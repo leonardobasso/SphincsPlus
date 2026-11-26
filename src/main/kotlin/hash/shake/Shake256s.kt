@@ -1,8 +1,11 @@
-package org.example.hash
+package hash.shake
 
 import org.bouncycastle.crypto.digests.SHAKEDigest
+import org.example.hash.HashInterface
 import org.example.utils.classes.Address
 import org.example.utils.classes.PublicKey
+import java.security.MessageDigest
+
 
 @OptIn(ExperimentalUnsignedTypes::class)
 class Shake256s(
@@ -13,7 +16,8 @@ class Shake256s(
     val a: Int,
 ) : HashInterface {
 
-    private val md = SHAKEDigest(256)
+    private val md = MessageDigest.getInstance("SHAKE256")
+    private val varMd = SHAKEDigest(256)
     private val m = ((k * a + 7) / 8) + ((height - height / layers + 7) / 8) + ((height / layers + 7) / 8)
 
 
@@ -27,9 +31,8 @@ class Shake256s(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(msg.asByteArray(), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
+
     }
 
     override fun hashPRF(SKSeed: UByteArray, PKSeed: UByteArray, address: Address): UByteArray {
@@ -39,9 +42,8 @@ class Shake256s(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(SKSeed.asByteArray(), 0, SKSeed.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
+
 
     }
 
@@ -54,9 +56,8 @@ class Shake256s(
         md.update(address.address.asByteArray(), 0, address.size)
         msg.forEach { m -> md.update(m.asByteArray(), 0, m.size) }
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
+
 
     }
 
@@ -69,9 +70,8 @@ class Shake256s(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(msg.asByteArray(), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
+
 
     }
 
@@ -84,9 +84,8 @@ class Shake256s(
         md.update(opt.asByteArray(), 0, opt.size)
         md.update(msg.asByteArray(), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
+
     }
 
     override fun hashHMsg(
@@ -99,10 +98,7 @@ class Shake256s(
         md.update(publicKey.root.asByteArray(), 0, publicKey.root.size)
         md.update(message.asByteArray(), 0, message.size)
 
-        val out = ByteArray(m)
-        md.doFinal(out, 0, m)
-
-        return out.toUByteArray()
+        return md.digest().copyOf(m).toUByteArray()
 
     }
 

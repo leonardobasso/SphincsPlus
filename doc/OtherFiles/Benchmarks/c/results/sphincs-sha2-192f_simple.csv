@@ -1,0 +1,4 @@
+name, mean (ns), stddev (%), confidence (%)
+sphincs.keygen, 924219, 7.323443, 2.223284,
+state.sign, 22557520, 0.283252, 0.230738,
+state.verify, 1225967, 1.557255, 0.442995,

@@ -5,10 +5,10 @@ import kotlinx.benchmark.Mode
 import kotlinx.benchmark.OutputTimeUnit
 import kotlinx.benchmark.Param
 import kotlinx.benchmark.Setup
-import org.example.hash.Sha2r
-import org.example.hash.Sha2s
-import org.example.hash.Shake256r
-import org.example.hash.Shake256s
+import hash.sha.Sha2r
+import hash.sha.Sha2s
+import hash.shake.Shake256r
+import hash.shake.Shake256s
 import org.openjdk.jmh.annotations.Scope
 import org.openjdk.jmh.annotations.State
 import org.openjdk.jmh.annotations.Warmup

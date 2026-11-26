@@ -1,9 +1,10 @@
-package org.example.hash
+package hash.sha
 
 import org.bouncycastle.crypto.digests.SHA256Digest
 import org.bouncycastle.crypto.digests.SHA512Digest
 import org.bouncycastle.crypto.generators.MGF1BytesGenerator
 import org.bouncycastle.crypto.params.MGFParameters
+import org.example.hash.HashInterface
 import org.example.utils.classes.Address
 import org.example.utils.classes.PublicKey
 import java.security.MessageDigest
@@ -122,11 +123,10 @@ class Sha2s(
         mdX.update(publicKey.root)
         mdX.update(message)
 
-        val len = m
-        val out = ByteArray(len)
+        val out = ByteArray(m)
 
         mgf.init(MGFParameters(r.asByteArray() + publicKey.seed.asByteArray() + mdX.digest()))
-        mgf.generateBytes(out, 0, len)
+        mgf.generateBytes(out, 0, m)
 
         return out.toUByteArray()
 

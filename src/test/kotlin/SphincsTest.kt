@@ -1,8 +1,8 @@
 import org.example.hash.HashInterface
-import org.example.hash.Sha2r
-import org.example.hash.Sha2s
-import org.example.hash.Shake256r
-import org.example.hash.Shake256s
+import hash.sha.Sha2r
+import hash.sha.Sha2s
+import hash.shake.Shake256r
+import hash.shake.Shake256s
 import org.example.hypertree.Hypertree
 import org.example.sphincs.Sphincs
 import org.example.sphincs.SphincsSignature
@@ -24,7 +24,7 @@ class SphincsTest {
 
 
 
-    @ParameterizedTest(name = "FORS sign test - {0} {1}")
+    @ParameterizedTest(name = "Sphincs sign test - {0} {1}")
     @MethodSource("provideSphincsConfigurations")
     fun `verify Sphincs`(hash: String, variant: String) {
         val n: Int

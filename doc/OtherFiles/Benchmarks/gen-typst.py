@@ -2,7 +2,17 @@ import json
 import csv
 import os
 import math
+import re
 
+variants = ["128f", "128s", "192f", "192s", "256f", "256s"]
+ops_titles = [("keygen", "Keygen"), ("sign", "Sign"), ("verify", "Verify")]
+hash_titles = [
+    ("Sha2s", "Sha2 Simple"),
+    ("Sha2r", "Sha2 Robust"),
+    ("Shake256s", "Shake256 Simple"),
+    ("Shake256r", "Shake256 Robust"),
+]
+# Kotlin
 with open("kotlin/benchmark.json", "r", encoding="utf-8") as f:
     kotlin_raw = json.load(f)
 
@@ -14,14 +24,15 @@ for entry in kotlin_raw:
     score_ms = entry["primaryMetric"]["score"]
     kotlin_data[op].setdefault(h_name, {})[var] = score_ms
 
+# C
 c_hash_map = {
     ("sha2", "simple"): "Sha2s",
     ("sha2", "robust"): "Sha2r",
     ("shake", "simple"): "Shake256s",
     ("shake", "robust"): "Shake256r",
 }
-variants = ["128f", "128s", "192f", "192s", "256f", "256s"]
 c_data = {"keygen": {}, "sign": {}, "verify": {}}
+
 
 for (c_hash, thash), k_hash in c_hash_map.items():
     for var in variants:
@@ -38,14 +49,36 @@ for (c_hash, thash), k_hash in c_hash_map.items():
                 mean_ms = mean_ns / 1_000_000.0
                 c_data[bench_name].setdefault(k_hash, {})[var] = mean_ms
 mean_ms
+# Go
+go_data = {"keygen": {}, "sign": {}, "verify": {}}
+go_samples = {}
+pattern = re.compile(
+    r"BenchmarkSphincsPlus/(Keygen|Sign|Verify)_(SHA256|SHAKE256)(128f|128s|192f|192s|256f|256s)-(Simple|Robust)-\d+\s+\d+\s+([\d.]+)\s+ns/op"
+)
 
-ops_titles = [("keygen", "Keygen"), ("sign", "Sign"), ("verify", "Verify")]
-hash_titles = [
-    ("Sha2s", "Sha2 Simple"),
-    ("Sha2r", "Sha2 Robust"),
-    ("Shake256s", "Shake256 Simple"),
-    ("Shake256r", "Shake256 Robust"),
-]
+go_hash_map = {
+    ("SHA256", "Simple"): "Sha2s",
+    ("SHA256", "Robust"): "Sha2r",
+    ("SHAKE256", "Simple"): "Shake256s",
+    ("SHAKE256", "Robust"): "Shake256r",
+}
+
+with open("go/results_go.txt", "r", encoding="utf-8") as f:
+    for line in f:
+        match = pattern.search(line)
+        if match:
+            op = match.group(1).lower()
+            raw_hash = match.group(2)
+            var = match.group(3)
+            thash = match.group(4)
+            ns_op = float(match.group(5))
+
+            k_hash = go_hash_map[(raw_hash, thash)]
+            go_samples.setdefault((op, k_hash, var), []).append(ns_op / 1_000_000.0)
+
+
+for (op, k_hash, var), vals in go_samples.items():
+    go_data[op].setdefault(k_hash, {})[var] = sum(vals) / len(vals)
 
 def fmt(val):
     return f"[{val:.3f} ms]" if val is not None else "[-]"
@@ -60,12 +93,14 @@ for op_key, op_title in ops_titles:
 
         k_vals = [fmt(kotlin_data.get(op_key, {}).get(h_key, {}).get(v)) for v in variants]
         c_vals = [fmt(c_data.get(op_key, {}).get(h_key, {}).get(v)) for v in variants]
+        g_vals = [fmt(go_data.get(op_key, {}).get(h_key, {}).get(v)) for v in variants]
 
         print(f"  [*Kotlin*], {', '.join(k_vals)},")
         print(f"  [*C*], {', '.join(c_vals)},")
+        print(f"  [*Go*], {', '.join(g_vals)},")
         print(")\n")
 print(f"--------------------------------------------------------------------------------------------------------------------")
-languages = {"C": c_data}
+languages = {"C": c_data, "Go": go_data}
 baseline = kotlin_data
 print("=== Math analysis ===\n")
 def geo_mean(ratios):

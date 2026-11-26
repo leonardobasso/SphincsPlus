@@ -5,9 +5,9 @@ import org.example.utils.classes.PublicKey
 
 /**
  * Interface for the hash functions used in Sphincs+
- * @see Sha2s
- * @see Sha2r
- * @see Shake256s
+ * @see hash.sha.Sha2s
+ * @see hash.sha.Sha2r
+ * @see hash.shake.Shake256s
  */
 interface HashInterface {
     /**

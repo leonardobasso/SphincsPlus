@@ -1,8 +1,10 @@
-package org.example.hash
+package hash.shake
 
 import org.bouncycastle.crypto.digests.SHAKEDigest
+import org.example.hash.HashInterface
 import org.example.utils.classes.Address
 import org.example.utils.classes.PublicKey
+import java.security.MessageDigest
 import kotlin.experimental.xor
 
 @OptIn(ExperimentalUnsignedTypes::class)
@@ -14,8 +16,8 @@ class Shake256r(
     val a: Int,
 ) : HashInterface {
 
-    private val md = SHAKEDigest(256)
-    private val maskDigest = SHAKEDigest(256)
+    private val md = MessageDigest.getInstance("SHAKE256")
+    private val varMd = SHAKEDigest(256)
     private val m = ((k * a + 7) / 8) + ((height - height / layers + 7) / 8) + ((height / layers + 7) / 8)
 
     /**
@@ -29,11 +31,11 @@ class Shake256r(
     private fun generateMask(PKSeed: UByteArray, address: Address, size: Int): ByteArray {
         val mask = ByteArray(size)
 
-        maskDigest.reset()
-        maskDigest.update(PKSeed.asByteArray(), 0, PKSeed.size)
-        maskDigest.update(address.address.asByteArray(), 0, address.size)
+        varMd.reset()
+        varMd.update(PKSeed.asByteArray(), 0, PKSeed.size)
+        varMd.update(address.address.asByteArray(), 0, address.size)
 
-        maskDigest.doFinal(mask, 0, mask.size)
+        varMd.doFinal(mask, 0, mask.size)
         return mask
 
     }
@@ -61,15 +63,17 @@ class Shake256r(
      * @return the masked message
      */
     private fun maskMessage(message: UByteArray, PKSeed: UByteArray, address: Address): ByteArray {
-        val mask = ByteArray(message.size)
-
-        maskDigest.reset()
-        maskDigest.update(PKSeed.asByteArray(), 0, PKSeed.size)
-        maskDigest.update(address.address.asByteArray(), 0, address.size)
-
-        maskDigest.doFinal(mask, 0, mask.size)
+        val mask = if (message.size <= 64) {
+            md.reset()
+            md.update(PKSeed.asByteArray())
+            md.update(address.address.asByteArray())
+            md.digest()
+        } else {
+            generateMask(PKSeed, address, message.size)
+        }
 
         return ByteArray(message.size) { i -> message[i].toByte() xor mask[i] }
+
     }
 
 
@@ -82,9 +86,7 @@ class Shake256r(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(maskMessage(msg, PKSeed, address), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
     }
 
     override fun hashPRF(SKSeed: UByteArray, PKSeed: UByteArray, address: Address): UByteArray {
@@ -94,28 +96,31 @@ class Shake256r(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(SKSeed.asByteArray(), 0, SKSeed.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
 
     }
     override fun hashTl(
         PKSeed: UByteArray, address: Address, msg: Array<UByteArray>
     ): UByteArray {
+        val blockSize = msg[0].size
+        val totalSize = msg.size * blockSize
+
+        val mask = generateMask(PKSeed, address, totalSize)
+
         md.reset()
+        md.update(PKSeed.asByteArray())
+        md.update(address.address.asByteArray())
 
-        md.update(PKSeed.asByteArray(), 0, PKSeed.size)
-        md.update(address.address.asByteArray(), 0, address.size)
-
-        val mask = generateMask(PKSeed, address, msg[0].size)
-        msg.forEach { m ->
-            md.update(maskMessage(m, mask), 0, m.size)
+        for (i in msg.indices) {
+            val offset = i * blockSize
+            val currentBlock = msg[i]
+            val maskedBlock = ByteArray(blockSize) { j ->
+                currentBlock[j].toByte() xor mask[offset + j]
+            }
+            md.update(maskedBlock)
         }
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
-
+        return md.digest().copyOf(n).toUByteArray()
     }
 
     override fun hashH(
@@ -127,9 +132,7 @@ class Shake256r(
         md.update(address.address.asByteArray(), 0, address.size)
         md.update(maskMessage(msg, PKSeed, address), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
 
     }
 
@@ -142,9 +145,7 @@ class Shake256r(
         md.update(opt.asByteArray(), 0, opt.size)
         md.update(msg.asByteArray(), 0, msg.size)
 
-        val out = ByteArray(n)
-        md.doFinal(out, 0, n)
-        return out.toUByteArray()
+        return md.digest().copyOf(n).toUByteArray()
     }
 
     override fun hashHMsg(
@@ -157,10 +158,8 @@ class Shake256r(
         md.update(publicKey.root.asByteArray(), 0, publicKey.root.size)
         md.update(message.asByteArray(), 0, message.size)
 
-        val out = ByteArray(m)
-        md.doFinal(out, 0, m)
+        return md.digest().copyOf(m).toUByteArray()
 
-        return out.toUByteArray()
 
     }
 

@@ -1,9 +1,9 @@
 import org.example.fors.FORS
 import org.example.hash.HashInterface
-import org.example.hash.Sha2r
-import org.example.hash.Sha2s
-import org.example.hash.Shake256r
-import org.example.hash.Shake256s
+import hash.sha.Sha2r
+import hash.sha.Sha2s
+import hash.shake.Shake256r
+import hash.shake.Shake256s
 import org.example.utils.classes.Address
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.Arguments

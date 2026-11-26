@@ -1,0 +1,4252 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.323143572686759,
+            "scoreError" : 0.08871969688404796,
+            "scoreConfidence" : [
+                1.234423875802711,
+                1.411863269570807
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2966526520618558,
+                "50.0" : 1.3327625379494008,
+                "90.0" : 1.3509024040268456,
+                "95.0" : 1.3509024040268456,
+                "99.0" : 1.3509024040268456,
+                "99.9" : 1.3509024040268456,
+                "99.99" : 1.3509024040268456,
+                "99.999" : 1.3509024040268456,
+                "99.9999" : 1.3509024040268456,
+                "100.0" : 1.3509024040268456
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.3018998264248705,
+                    1.2966526520618558,
+                    1.3335004429708224,
+                    1.3327625379494008,
+                    1.3509024040268456
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 84.79255454615385,
+            "scoreError" : 5.0314508386683725,
+            "scoreConfidence" : [
+                79.76110370748547,
+                89.82400538482223
+            ],
+            "scorePercentiles" : {
+                "0.0" : 83.62226923076923,
+                "50.0" : 84.37526041666666,
+                "90.0" : 86.91953825,
+                "95.0" : 86.91953825,
+                "99.0" : 86.91953825,
+                "99.9" : 86.91953825,
+                "99.99" : 86.91953825,
+                "99.999" : 86.91953825,
+                "99.9999" : 86.91953825,
+                "100.0" : 86.91953825
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    83.96782291666666,
+                    83.62226923076923,
+                    84.37526041666666,
+                    85.07788191666667,
+                    86.91953825
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 2.1952139456698965,
+            "scoreError" : 0.08284705074465587,
+            "scoreConfidence" : [
+                2.1123668949252408,
+                2.278060996414552
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.1660902478448274,
+                "50.0" : 2.1911054814814817,
+                "90.0" : 2.2178493942731277,
+                "95.0" : 2.2178493942731277,
+                "99.0" : 2.2178493942731277,
+                "99.9" : 2.2178493942731277,
+                "99.99" : 2.2178493942731277,
+                "99.999" : 2.2178493942731277,
+                "99.9999" : 2.2178493942731277,
+                "100.0" : 2.2178493942731277
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.1911054814814817,
+                    2.2149695308370045,
+                    2.1660902478448274,
+                    2.2178493942731277,
+                    2.1860550739130433
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 145.22850300357143,
+            "scoreError" : 11.235906837145118,
+            "scoreConfidence" : [
+                133.99259616642632,
+                156.46440984071654
+            ],
+            "scorePercentiles" : {
+                "0.0" : 141.431770875,
+                "50.0" : 144.446131,
+                "90.0" : 148.5013392857143,
+                "95.0" : 148.5013392857143,
+                "99.0" : 148.5013392857143,
+                "99.9" : 148.5013392857143,
+                "99.99" : 148.5013392857143,
+                "99.999" : 148.5013392857143,
+                "99.9999" : 148.5013392857143,
+                "100.0" : 148.5013392857143
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    148.5013392857143,
+                    144.446131,
+                    143.949625,
+                    147.81364885714285,
+                    141.431770875
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 5.397733998785034,
+            "scoreError" : 0.2963239825613627,
+            "scoreConfidence" : [
+                5.101410016223671,
+                5.694057981346397
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5.273068277486911,
+                "50.0" : 5.4333902365591396,
+                "90.0" : 5.45501734054054,
+                "95.0" : 5.45501734054054,
+                "99.0" : 5.45501734054054,
+                "99.9" : 5.45501734054054,
+                "99.99" : 5.45501734054054,
+                "99.999" : 5.45501734054054,
+                "99.9999" : 5.45501734054054,
+                "100.0" : 5.45501734054054
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    5.273068277486911,
+                    5.374288340425532,
+                    5.4333902365591396,
+                    5.45501734054054,
+                    5.452905798913044
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 86.55887291666666,
+            "scoreError" : 1.6681202977209588,
+            "scoreConfidence" : [
+                84.8907526189457,
+                88.22699321438762
+            ],
+            "scorePercentiles" : {
+                "0.0" : 85.98051733333334,
+                "50.0" : 86.60489583333333,
+                "90.0" : 87.08525,
+                "95.0" : 87.08525,
+                "99.0" : 87.08525,
+                "99.9" : 87.08525,
+                "99.99" : 87.08525,
+                "99.999" : 87.08525,
+                "99.9999" : 87.08525,
+                "100.0" : 87.08525
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    86.30015975,
+                    86.60489583333333,
+                    85.98051733333334,
+                    86.82354166666667,
+                    87.08525
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.4285322860202447,
+            "scoreError" : 0.03280346258046277,
+            "scoreConfidence" : [
+                0.3957288234397819,
+                0.4613357486007075
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.41759825417362273,
+                "50.0" : 0.4268055790144435,
+                "90.0" : 0.44069234984655853,
+                "95.0" : 0.44069234984655853,
+                "99.0" : 0.44069234984655853,
+                "99.9" : 0.44069234984655853,
+                "99.99" : 0.44069234984655853,
+                "99.999" : 0.44069234984655853,
+                "99.9999" : 0.44069234984655853,
+                "100.0" : 0.44069234984655853
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.4319261344501718,
+                    0.41759825417362273,
+                    0.4268055790144435,
+                    0.4256391126164268,
+                    0.44069234984655853
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 21.347871051241135,
+            "scoreError" : 0.6926353186971408,
+            "scoreConfidence" : [
+                20.655235732543993,
+                22.040506369938278
+            ],
+            "scorePercentiles" : {
+                "0.0" : 21.1566336875,
+                "50.0" : 21.265529520833333,
+                "90.0" : 21.59871719148936,
+                "95.0" : 21.59871719148936,
+                "99.0" : 21.59871719148936,
+                "99.9" : 21.59871719148936,
+                "99.99" : 21.59871719148936,
+                "99.999" : 21.59871719148936,
+                "99.9999" : 21.59871719148936,
+                "100.0" : 21.59871719148936
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    21.59871719148936,
+                    21.265529520833333,
+                    21.1566336875,
+                    21.466210106382977,
+                    21.25226475
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 0.46514911612783594,
+            "scoreError" : 0.012410629973037136,
+            "scoreConfidence" : [
+                0.4527384861547988,
+                0.4775597461008731
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.46032251032583754,
+                "50.0" : 0.46487268839574664,
+                "90.0" : 0.4686794093240093,
+                "95.0" : 0.4686794093240093,
+                "99.0" : 0.4686794093240093,
+                "99.9" : 0.4686794093240093,
+                "99.99" : 0.4686794093240093,
+                "99.999" : 0.4686794093240093,
+                "99.9999" : 0.4686794093240093,
+                "100.0" : 0.4686794093240093
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.46443904305555556,
+                    0.46032251032583754,
+                    0.4674319295380308,
+                    0.46487268839574664,
+                    0.4686794093240093
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 34.34857899195402,
+            "scoreError" : 0.8043419518067869,
+            "scoreConfidence" : [
+                33.54423704014724,
+                35.152920943760805
+            ],
+            "scorePercentiles" : {
+                "0.0" : 34.12722083333333,
+                "50.0" : 34.32567916666667,
+                "90.0" : 34.667015793103445,
+                "95.0" : 34.667015793103445,
+                "99.0" : 34.667015793103445,
+                "99.9" : 34.667015793103445,
+                "99.99" : 34.667015793103445,
+                "99.999" : 34.667015793103445,
+                "99.9999" : 34.667015793103445,
+                "100.0" : 34.667015793103445
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    34.667015793103445,
+                    34.32567916666667,
+                    34.209375,
+                    34.12722083333333,
+                    34.413604166666666
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 1.1791365789540662,
+            "scoreError" : 0.029793129531231467,
+            "scoreConfidence" : [
+                1.1493434494228347,
+                1.2089297084852977
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.1705051420256112,
+                "50.0" : 1.180961707746479,
+                "90.0" : 1.1865891308962264,
+                "95.0" : 1.1865891308962264,
+                "99.0" : 1.1865891308962264,
+                "99.9" : 1.1865891308962264,
+                "99.99" : 1.1865891308962264,
+                "99.999" : 1.1865891308962264,
+                "99.9999" : 1.1865891308962264,
+                "100.0" : 1.1865891308962264
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.1715376841491842,
+                    1.1705051420256112,
+                    1.1860892299528303,
+                    1.1865891308962264,
+                    1.180961707746479
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 19.026445720545073,
+            "scoreError" : 0.447370873026955,
+            "scoreConfidence" : [
+                18.579074847518118,
+                19.473816593572028
+            ],
+            "scorePercentiles" : {
+                "0.0" : 18.87787424074074,
+                "50.0" : 19.005432377358492,
+                "90.0" : 19.159504716981132,
+                "95.0" : 19.159504716981132,
+                "99.0" : 19.159504716981132,
+                "99.9" : 19.159504716981132,
+                "99.99" : 19.159504716981132,
+                "99.999" : 19.159504716981132,
+                "99.9999" : 19.159504716981132,
+                "100.0" : 19.159504716981132
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    18.87787424074074,
+                    18.963760814814815,
+                    19.12565645283019,
+                    19.159504716981132,
+                    19.005432377358492
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.320207477711405,
+            "scoreError" : 0.05065146394861823,
+            "scoreConfidence" : [
+                1.2695560137627868,
+                1.3708589416600232
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2992906394293127,
+                "50.0" : 1.3206205592105262,
+                "90.0" : 1.3335370053262317,
+                "95.0" : 1.3335370053262317,
+                "99.0" : 1.3335370053262317,
+                "99.9" : 1.3335370053262317,
+                "99.99" : 1.3335370053262317,
+                "99.999" : 1.3335370053262317,
+                "99.9999" : 1.3335370053262317,
+                "100.0" : 1.3335370053262317
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.3187439697368422,
+                    1.2992906394293127,
+                    1.3335370053262317,
+                    1.3288452148541114,
+                    1.3206205592105262
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 89.10591665,
+            "scoreError" : 5.125706024057106,
+            "scoreConfidence" : [
+                83.98021062594289,
+                94.2316226740571
+            ],
+            "scorePercentiles" : {
+                "0.0" : 87.24660066666667,
+                "50.0" : 89.19964583333334,
+                "90.0" : 90.56754166666667,
+                "95.0" : 90.56754166666667,
+                "99.0" : 90.56754166666667,
+                "99.9" : 90.56754166666667,
+                "99.99" : 90.56754166666667,
+                "99.999" : 90.56754166666667,
+                "99.9999" : 90.56754166666667,
+                "100.0" : 90.56754166666667
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    90.56754166666667,
+                    88.40959375,
+                    89.19964583333334,
+                    87.24660066666667,
+                    90.10620133333333
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 1.9014264367018014,
+            "scoreError" : 0.05466795088215903,
+            "scoreConfidence" : [
+                1.8467584858196424,
+                1.9560943875839605
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.8855124850187266,
+                "50.0" : 1.898458883018868,
+                "90.0" : 1.9185865249042147,
+                "95.0" : 1.9185865249042147,
+                "99.0" : 1.9185865249042147,
+                "99.9" : 1.9185865249042147,
+                "99.99" : 1.9185865249042147,
+                "99.999" : 1.9185865249042147,
+                "99.9999" : 1.9185865249042147,
+                "100.0" : 1.9185865249042147
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.9134275969581749,
+                    1.8855124850187266,
+                    1.9185865249042147,
+                    1.898458883018868,
+                    1.8911466936090227
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 126.74440532222222,
+            "scoreError" : 4.202076883219527,
+            "scoreConfidence" : [
+                122.54232843900269,
+                130.94648220544175
+            ],
+            "scorePercentiles" : {
+                "0.0" : 125.8290371111111,
+                "50.0" : 126.4110885,
+                "90.0" : 128.484890625,
+                "95.0" : 128.484890625,
+                "99.0" : 128.484890625,
+                "99.9" : 128.484890625,
+                "99.99" : 128.484890625,
+                "99.999" : 128.484890625,
+                "99.9999" : 128.484890625,
+                "100.0" : 128.484890625
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    126.4110885,
+                    125.9222135,
+                    128.484890625,
+                    127.074796875,
+                    125.8290371111111
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 5.108054389629461,
+            "scoreError" : 0.2898447127291756,
+            "scoreConfidence" : [
+                4.818209676900286,
+                5.397899102358637
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.977384698019802,
+                "50.0" : 5.134585882653061,
+                "90.0" : 5.160438461538462,
+                "95.0" : 5.160438461538462,
+                "99.0" : 5.160438461538462,
+                "99.9" : 5.160438461538462,
+                "99.99" : 5.160438461538462,
+                "99.999" : 5.160438461538462,
+                "99.9999" : 5.160438461538462,
+                "100.0" : 5.160438461538462
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    4.977384698019802,
+                    5.113912436548223,
+                    5.153950469387755,
+                    5.160438461538462,
+                    5.134585882653061
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 82.57116651153845,
+            "scoreError" : 4.151936013912558,
+            "scoreConfidence" : [
+                78.41923049762589,
+                86.72310252545101
+            ],
+            "scorePercentiles" : {
+                "0.0" : 81.35575323076922,
+                "50.0" : 82.40975646153846,
+                "90.0" : 84.31840625,
+                "95.0" : 84.31840625,
+                "99.0" : 84.31840625,
+                "99.9" : 84.31840625,
+                "99.99" : 84.31840625,
+                "99.999" : 84.31840625,
+                "99.9999" : 84.31840625,
+                "100.0" : 84.31840625
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    84.31840625,
+                    82.49934292307692,
+                    82.27257369230769,
+                    82.40975646153846,
+                    81.35575323076922
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.6982799953192134,
+            "scoreError" : 0.043321144478025576,
+            "scoreConfidence" : [
+                0.6549588508411878,
+                0.741601139797239
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6843506923076923,
+                "50.0" : 0.6943801286307054,
+                "90.0" : 0.7102584456214689,
+                "95.0" : 0.7102584456214689,
+                "99.0" : 0.7102584456214689,
+                "99.9" : 0.7102584456214689,
+                "99.99" : 0.7102584456214689,
+                "99.999" : 0.7102584456214689,
+                "99.9999" : 0.7102584456214689,
+                "100.0" : 0.7102584456214689
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.6943801286307054,
+                    0.6929455258442454,
+                    0.6843506923076923,
+                    0.7102584456214689,
+                    0.7094651841919548
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 44.69163514782609,
+            "scoreError" : 0.696139576612222,
+            "scoreConfidence" : [
+                43.995495571213866,
+                45.387774724438316
+            ],
+            "scorePercentiles" : {
+                "0.0" : 44.48654347826087,
+                "50.0" : 44.725887695652176,
+                "90.0" : 44.92877356521739,
+                "95.0" : 44.92877356521739,
+                "99.0" : 44.92877356521739,
+                "99.9" : 44.92877356521739,
+                "99.99" : 44.92877356521739,
+                "99.999" : 44.92877356521739,
+                "99.9999" : 44.92877356521739,
+                "100.0" : 44.92877356521739
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    44.48654347826087,
+                    44.537934782608694,
+                    44.7790362173913,
+                    44.725887695652176,
+                    44.92877356521739
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 1.0196035725396728,
+            "scoreError" : 0.13392112577774823,
+            "scoreConfidence" : [
+                0.8856824467619246,
+                1.153524698317421
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.9720600775193798,
+                "50.0" : 1.0227586469989827,
+                "90.0" : 1.0637574074074074,
+                "95.0" : 1.0637574074074074,
+                "99.0" : 1.0637574074074074,
+                "99.9" : 1.0637574074074074,
+                "99.99" : 1.0637574074074074,
+                "99.999" : 1.0637574074074074,
+                "99.9999" : 1.0637574074074074,
+                "100.0" : 1.0637574074074074
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.0021373788634098,
+                    0.9720600775193798,
+                    1.0227586469989827,
+                    1.0373043519091847,
+                    1.0637574074074074
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 65.443157825,
+            "scoreError" : 3.289562313373542,
+            "scoreConfidence" : [
+                62.153595511626456,
+                68.73272013837354
+            ],
+            "scorePercentiles" : {
+                "0.0" : 64.0239375,
+                "50.0" : 65.67553125,
+                "90.0" : 66.19270575,
+                "95.0" : 66.19270575,
+                "99.0" : 66.19270575,
+                "99.9" : 66.19270575,
+                "99.99" : 66.19270575,
+                "99.999" : 66.19270575,
+                "99.9999" : 66.19270575,
+                "100.0" : 66.19270575
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    64.0239375,
+                    65.9729479375,
+                    65.67553125,
+                    65.3506666875,
+                    66.19270575
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 2.6619506727073663,
+            "scoreError" : 0.10269716044283084,
+            "scoreConfidence" : [
+                2.5592535122645357,
+                2.764647833150197
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.627208767624021,
+                "50.0" : 2.679549577540107,
+                "90.0" : 2.6831205546666665,
+                "95.0" : 2.6831205546666665,
+                "99.0" : 2.6831205546666665,
+                "99.9" : 2.6831205546666665,
+                "99.99" : 2.6831205546666665,
+                "99.999" : 2.6831205546666665,
+                "99.9999" : 2.6831205546666665,
+                "100.0" : 2.6831205546666665
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.6390543517060365,
+                    2.627208767624021,
+                    2.6831205546666665,
+                    2.680820112,
+                    2.679549577540107
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 43.16739414927536,
+            "scoreError" : 2.719730491324508,
+            "scoreConfidence" : [
+                40.447663657950855,
+                45.887124640599865
+            ],
+            "scorePercentiles" : {
+                "0.0" : 42.342166666666664,
+                "50.0" : 43.41660241666667,
+                "90.0" : 44.03642391304348,
+                "95.0" : 44.03642391304348,
+                "99.0" : 44.03642391304348,
+                "99.9" : 44.03642391304348,
+                "99.99" : 44.03642391304348,
+                "99.999" : 44.03642391304348,
+                "99.9999" : 44.03642391304348,
+                "100.0" : 44.03642391304348
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    42.544326375,
+                    43.497451375,
+                    44.03642391304348,
+                    43.41660241666667,
+                    42.342166666666664
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 31.60796899286413,
+            "scoreError" : 2.678135790623325,
+            "scoreConfidence" : [
+                28.929833202240804,
+                34.28610478348745
+            ],
+            "scorePercentiles" : {
+                "0.0" : 30.889167909090908,
+                "50.0" : 31.33953787878788,
+                "90.0" : 32.599313161290326,
+                "95.0" : 32.599313161290326,
+                "99.0" : 32.599313161290326,
+                "99.9" : 32.599313161290326,
+                "99.99" : 32.599313161290326,
+                "99.999" : 32.599313161290326,
+                "99.9999" : 32.599313161290326,
+                "100.0" : 32.599313161290326
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    32.0321745,
+                    31.33953787878788,
+                    32.599313161290326,
+                    31.179651515151516,
+                    30.889167909090908
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 702.4387749,
+            "scoreError" : 40.35272635485958,
+            "scoreConfidence" : [
+                662.0860485451404,
+                742.7915012548596
+            ],
+            "scorePercentiles" : {
+                "0.0" : 689.0590205,
+                "50.0" : 709.571708,
+                "90.0" : 710.258771,
+                "95.0" : 710.258771,
+                "99.0" : 710.258771,
+                "99.9" : 710.258771,
+                "99.99" : 710.258771,
+                "99.999" : 710.258771,
+                "99.9999" : 710.258771,
+                "100.0" : 710.258771
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    710.258771,
+                    689.0590205,
+                    693.079229,
+                    709.571708,
+                    710.225146
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 51.86909125,
+            "scoreError" : 1.669030192705246,
+            "scoreConfidence" : [
+                50.200061057294754,
+                53.53812144270524
+            ],
+            "scorePercentiles" : {
+                "0.0" : 51.55860625,
+                "50.0" : 51.73433335,
+                "90.0" : 52.6190833,
+                "95.0" : 52.6190833,
+                "99.0" : 52.6190833,
+                "99.9" : 52.6190833,
+                "99.99" : 52.6190833,
+                "99.999" : 52.6190833,
+                "99.9999" : 52.6190833,
+                "100.0" : 52.6190833
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    51.83504375,
+                    51.73433335,
+                    51.55860625,
+                    51.5983896,
+                    52.6190833
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1208.313958,
+            "scoreError" : 52.912555206702855,
+            "scoreConfidence" : [
+                1155.4014027932972,
+                1261.2265132067027
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1196.313791,
+                "50.0" : 1202.324208,
+                "90.0" : 1229.08625,
+                "95.0" : 1229.08625,
+                "99.0" : 1229.08625,
+                "99.9" : 1229.08625,
+                "99.99" : 1229.08625,
+                "99.999" : 1229.08625,
+                "99.9999" : 1229.08625,
+                "100.0" : 1229.08625
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1229.08625,
+                    1196.313791,
+                    1215.290708,
+                    1198.554833,
+                    1202.324208
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 101.96480084,
+            "scoreError" : 1.7367195665342128,
+            "scoreConfidence" : [
+                100.22808127346578,
+                103.70152040653421
+            ],
+            "scorePercentiles" : {
+                "0.0" : 101.6359291,
+                "50.0" : 101.7143875,
+                "90.0" : 102.7188084,
+                "95.0" : 102.7188084,
+                "99.0" : 102.7188084,
+                "99.9" : 102.7188084,
+                "99.99" : 102.7188084,
+                "99.999" : 102.7188084,
+                "99.9999" : 102.7188084,
+                "100.0" : 102.7188084
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    101.7143875,
+                    101.6359291,
+                    101.70565,
+                    102.0492292,
+                    102.7188084
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1031.41065,
+            "scoreError" : 17.868015823127305,
+            "scoreConfidence" : [
+                1013.5426341768728,
+                1049.2786658231273
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1028.389542,
+                "50.0" : 1029.457125,
+                "90.0" : 1039.603125,
+                "95.0" : 1039.603125,
+                "99.0" : 1039.603125,
+                "99.9" : 1039.603125,
+                "99.99" : 1039.603125,
+                "99.999" : 1039.603125,
+                "99.9999" : 1039.603125,
+                "100.0" : 1039.603125
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1039.603125,
+                    1029.13425,
+                    1028.389542,
+                    1030.469208,
+                    1029.457125
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 10.64372127582771,
+            "scoreError" : 1.0618900966246774,
+            "scoreConfidence" : [
+                9.581831179203032,
+                11.705611372452388
+            ],
+            "scorePercentiles" : {
+                "0.0" : 10.28401893939394,
+                "50.0" : 10.798992021276597,
+                "90.0" : 10.895439516129032,
+                "95.0" : 10.895439516129032,
+                "99.0" : 10.895439516129032,
+                "99.9" : 10.895439516129032,
+                "99.99" : 10.895439516129032,
+                "99.999" : 10.895439516129032,
+                "99.9999" : 10.895439516129032,
+                "100.0" : 10.895439516129032
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    10.798992021276597,
+                    10.28401893939394,
+                    10.82770788172043,
+                    10.895439516129032,
+                    10.412448020618557
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 193.4775236,
+            "scoreError" : 15.57393208292564,
+            "scoreConfidence" : [
+                177.90359151707437,
+                209.05145568292565
+            ],
+            "scorePercentiles" : {
+                "0.0" : 189.4558195,
+                "50.0" : 191.85490283333334,
+                "90.0" : 199.37563883333334,
+                "95.0" : 199.37563883333334,
+                "99.0" : 199.37563883333334,
+                "99.9" : 199.37563883333334,
+                "99.99" : 199.37563883333334,
+                "99.999" : 199.37563883333334,
+                "99.9999" : 199.37563883333334,
+                "100.0" : 199.37563883333334
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    191.85490283333334,
+                    189.4558195,
+                    190.921125,
+                    199.37563883333334,
+                    195.78013183333334
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 14.381967257384307,
+            "scoreError" : 0.20903585812671782,
+            "scoreConfidence" : [
+                14.172931399257589,
+                14.591003115511025
+            ],
+            "scorePercentiles" : {
+                "0.0" : 14.324805169014084,
+                "50.0" : 14.36603638028169,
+                "90.0" : 14.456544642857143,
+                "95.0" : 14.456544642857143,
+                "99.0" : 14.456544642857143,
+                "99.9" : 14.456544642857143,
+                "99.99" : 14.456544642857143,
+                "99.999" : 14.456544642857143,
+                "99.9999" : 14.456544642857143,
+                "100.0" : 14.456544642857143
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    14.417992366197183,
+                    14.456544642857143,
+                    14.34445772857143,
+                    14.324805169014084,
+                    14.36603638028169
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 316.31617919999997,
+            "scoreError" : 17.974115688543964,
+            "scoreConfidence" : [
+                298.342063511456,
+                334.29029488854394
+            ],
+            "scorePercentiles" : {
+                "0.0" : 311.21466675,
+                "50.0" : 316.25627075,
+                "90.0" : 323.063896,
+                "95.0" : 323.063896,
+                "99.0" : 323.063896,
+                "99.9" : 323.063896,
+                "99.99" : 323.063896,
+                "99.999" : 323.063896,
+                "99.9999" : 323.063896,
+                "100.0" : 323.063896
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    318.20028125,
+                    316.25627075,
+                    311.21466675,
+                    323.063896,
+                    312.84578125
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 27.71480992072072,
+            "scoreError" : 1.2549431624089256,
+            "scoreConfidence" : [
+                26.459866758311797,
+                28.969753083129646
+            ],
+            "scorePercentiles" : {
+                "0.0" : 27.43094481081081,
+                "50.0" : 27.582263513513514,
+                "90.0" : 28.246252333333334,
+                "95.0" : 28.246252333333334,
+                "99.0" : 28.246252333333334,
+                "99.9" : 28.246252333333334,
+                "99.99" : 28.246252333333334,
+                "99.999" : 28.246252333333334,
+                "99.9999" : 28.246252333333334,
+                "100.0" : 28.246252333333334
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    27.582263513513514,
+                    27.43094481081081,
+                    27.520070945945946,
+                    27.794518,
+                    28.246252333333334
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 288.53762075,
+            "scoreError" : 10.248223378859434,
+            "scoreConfidence" : [
+                278.2893973711405,
+                298.7858441288594
+            ],
+            "scorePercentiles" : {
+                "0.0" : 285.80528125,
+                "50.0" : 288.11534375,
+                "90.0" : 292.49194775,
+                "95.0" : 292.49194775,
+                "99.0" : 292.49194775,
+                "99.9" : 292.49194775,
+                "99.99" : 292.49194775,
+                "99.999" : 292.49194775,
+                "99.9999" : 292.49194775,
+                "100.0" : 292.49194775
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    286.59952075,
+                    289.67601025,
+                    288.11534375,
+                    292.49194775,
+                    285.80528125
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 30.677285062566845,
+            "scoreError" : 0.3895489500555921,
+            "scoreConfidence" : [
+                30.287736112511254,
+                31.066834012622436
+            ],
+            "scorePercentiles" : {
+                "0.0" : 30.514090676470587,
+                "50.0" : 30.72151390909091,
+                "90.0" : 30.76743687878788,
+                "95.0" : 30.76743687878788,
+                "99.0" : 30.76743687878788,
+                "99.9" : 30.76743687878788,
+                "99.99" : 30.76743687878788,
+                "99.999" : 30.76743687878788,
+                "99.9999" : 30.76743687878788,
+                "100.0" : 30.76743687878788
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    30.648068181818182,
+                    30.514090676470587,
+                    30.735315666666665,
+                    30.72151390909091,
+                    30.76743687878788
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 702.9937375000001,
+            "scoreError" : 38.13652203142235,
+            "scoreConfidence" : [
+                664.8572154685777,
+                741.1302595314224
+            ],
+            "scorePercentiles" : {
+                "0.0" : 689.5165625,
+                "50.0" : 701.779521,
+                "90.0" : 712.7072705,
+                "95.0" : 712.7072705,
+                "99.0" : 712.7072705,
+                "99.9" : 712.7072705,
+                "99.99" : 712.7072705,
+                "99.999" : 712.7072705,
+                "99.9999" : 712.7072705,
+                "100.0" : 712.7072705
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    712.6416045,
+                    689.5165625,
+                    698.323729,
+                    712.7072705,
+                    701.779521
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 49.08954286666667,
+            "scoreError" : 0.61074093224889,
+            "scoreConfidence" : [
+                48.47880193441778,
+                49.70028379891556
+            ],
+            "scorePercentiles" : {
+                "0.0" : 48.88481147619048,
+                "50.0" : 49.12651985714286,
+                "90.0" : 49.245099238095236,
+                "95.0" : 49.245099238095236,
+                "99.0" : 49.245099238095236,
+                "99.9" : 49.245099238095236,
+                "99.99" : 49.245099238095236,
+                "99.999" : 49.245099238095236,
+                "99.9999" : 49.245099238095236,
+                "100.0" : 49.245099238095236
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    48.967051619047616,
+                    49.12651985714286,
+                    48.88481147619048,
+                    49.22423214285714,
+                    49.245099238095236
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1187.2507832,
+            "scoreError" : 144.3025317251445,
+            "scoreConfidence" : [
+                1042.9482514748554,
+                1331.5533149251444
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1153.989041,
+                "50.0" : 1181.505416,
+                "90.0" : 1246.964458,
+                "95.0" : 1246.964458,
+                "99.0" : 1246.964458,
+                "99.9" : 1246.964458,
+                "99.99" : 1246.964458,
+                "99.999" : 1246.964458,
+                "99.9999" : 1246.964458,
+                "100.0" : 1246.964458
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1158.215709,
+                    1153.989041,
+                    1181.505416,
+                    1195.579292,
+                    1246.964458
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 104.20574582000002,
+            "scoreError" : 1.9023035051249855,
+            "scoreConfidence" : [
+                102.30344231487503,
+                106.10804932512501
+            ],
+            "scorePercentiles" : {
+                "0.0" : 103.3818292,
+                "50.0" : 104.3295292,
+                "90.0" : 104.7059583,
+                "95.0" : 104.7059583,
+                "99.0" : 104.7059583,
+                "99.9" : 104.7059583,
+                "99.99" : 104.7059583,
+                "99.999" : 104.7059583,
+                "99.9999" : 104.7059583,
+                "100.0" : 104.7059583
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    104.2286541,
+                    103.3818292,
+                    104.7059583,
+                    104.3827583,
+                    104.3295292
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1031.0757795000002,
+            "scoreError" : 58.760361257301355,
+            "scoreConfidence" : [
+                972.3154182426988,
+                1089.8361407573016
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1017.839917,
+                "50.0" : 1029.61725,
+                "90.0" : 1055.661459,
+                "95.0" : 1055.661459,
+                "99.0" : 1055.661459,
+                "99.9" : 1055.661459,
+                "99.99" : 1055.661459,
+                "99.999" : 1055.661459,
+                "99.9999" : 1055.661459,
+                "100.0" : 1055.661459
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1055.661459,
+                    1029.61725,
+                    1017.839917,
+                    1019.032042,
+                    1033.2282295
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 16.463539255103118,
+            "scoreError" : 0.31780523615405337,
+            "scoreConfidence" : [
+                16.145734018949064,
+                16.781344491257173
+            ],
+            "scorePercentiles" : {
+                "0.0" : 16.34108937096774,
+                "50.0" : 16.459227822580644,
+                "90.0" : 16.554951612903224,
+                "95.0" : 16.554951612903224,
+                "99.0" : 16.554951612903224,
+                "99.9" : 16.554951612903224,
+                "99.99" : 16.554951612903224,
+                "99.999" : 16.554951612903224,
+                "99.9999" : 16.554951612903224,
+                "100.0" : 16.554951612903224
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    16.440882387096774,
+                    16.34108937096774,
+                    16.52154508196721,
+                    16.554951612903224,
+                    16.459227822580644
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 353.3855804666666,
+            "scoreError" : 29.5628985943369,
+            "scoreConfidence" : [
+                323.8226818723297,
+                382.9484790610035
+            ],
+            "scorePercentiles" : {
+                "0.0" : 346.70663866666666,
+                "50.0" : 349.024861,
+                "90.0" : 363.3393473333333,
+                "95.0" : 363.3393473333333,
+                "99.0" : 363.3393473333333,
+                "99.9" : 363.3393473333333,
+                "99.99" : 363.3393473333333,
+                "99.999" : 363.3393473333333,
+                "99.9999" : 363.3393473333333,
+                "100.0" : 363.3393473333333
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    347.90863866666666,
+                    346.70663866666666,
+                    349.024861,
+                    359.9484166666667,
+                    363.3393473333333
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 27.3133906760471,
+            "scoreError" : 2.9620975476353055,
+            "scoreConfidence" : [
+                24.351293128411793,
+                30.275488223682405
+            ],
+            "scorePercentiles" : {
+                "0.0" : 26.273875,
+                "50.0" : 27.664054054054056,
+                "90.0" : 28.101836805555557,
+                "95.0" : 28.101836805555557,
+                "99.0" : 28.101836805555557,
+                "99.9" : 28.101836805555557,
+                "99.99" : 28.101836805555557,
+                "99.999" : 28.101836805555557,
+                "99.9999" : 28.101836805555557,
+                "100.0" : 28.101836805555557
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    26.745519736842105,
+                    26.273875,
+                    27.664054054054056,
+                    27.781667783783785,
+                    28.101836805555557
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 644.1062708000001,
+            "scoreError" : 89.48347517719954,
+            "scoreConfidence" : [
+                554.6227956228005,
+                733.5897459771996
+            ],
+            "scorePercentiles" : {
+                "0.0" : 611.9136665,
+                "50.0" : 658.208146,
+                "90.0" : 664.8426665,
+                "95.0" : 664.8426665,
+                "99.0" : 664.8426665,
+                "99.9" : 664.8426665,
+                "99.99" : 664.8426665,
+                "99.999" : 664.8426665,
+                "99.9999" : 664.8426665,
+                "100.0" : 664.8426665
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    611.9136665,
+                    627.108604,
+                    664.8426665,
+                    658.208146,
+                    658.458271
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 54.679325873684206,
+            "scoreError" : 0.823468953281047,
+            "scoreConfidence" : [
+                53.85585692040316,
+                55.50279482696525
+            ],
+            "scorePercentiles" : {
+                "0.0" : 54.397964894736845,
+                "50.0" : 54.728427631578946,
+                "90.0" : 54.94509210526316,
+                "95.0" : 54.94509210526316,
+                "99.0" : 54.94509210526316,
+                "99.9" : 54.94509210526316,
+                "99.99" : 54.94509210526316,
+                "99.999" : 54.94509210526316,
+                "99.9999" : 54.94509210526316,
+                "100.0" : 54.94509210526316
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    54.728427631578946,
+                    54.94509210526316,
+                    54.78537942105263,
+                    54.397964894736845,
+                    54.539765315789474
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 569.8754375999999,
+            "scoreError" : 53.777489988267874,
+            "scoreConfidence" : [
+                516.097947611732,
+                623.6529275882679
+            ],
+            "scorePercentiles" : {
+                "0.0" : 555.0043125,
+                "50.0" : 572.9788335,
+                "90.0" : 586.7300835,
+                "95.0" : 586.7300835,
+                "99.0" : 586.7300835,
+                "99.9" : 586.7300835,
+                "99.99" : 586.7300835,
+                "99.999" : 586.7300835,
+                "99.9999" : 586.7300835,
+                "100.0" : 586.7300835
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    555.0043125,
+                    556.0985415,
+                    586.7300835,
+                    572.9788335,
+                    578.565417
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 2.0612272202228885,
+            "scoreError" : 0.031090466972986838,
+            "scoreConfidence" : [
+                2.0301367532499017,
+                2.0923176871958753
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.0485196483739836,
+                "50.0" : 2.0622113102040815,
+                "90.0" : 2.0699623552361395,
+                "95.0" : 2.0699623552361395,
+                "99.0" : 2.0699623552361395,
+                "99.9" : 2.0699623552361395,
+                "99.99" : 2.0699623552361395,
+                "99.999" : 2.0699623552361395,
+                "99.9999" : 2.0699623552361395,
+                "100.0" : 2.0699623552361395
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.0699623552361395,
+                    2.0622113102040815,
+                    2.065683282208589,
+                    2.0597595050916495,
+                    2.0485196483739836
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.709999378510487,
+            "scoreError" : 0.00972865868275758,
+            "scoreConfidence" : [
+                0.7002707198277294,
+                0.7197280371932446
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7062458828510939,
+                "50.0" : 0.7103946322081576,
+                "90.0" : 0.712318873937677,
+                "95.0" : 0.712318873937677,
+                "99.0" : 0.712318873937677,
+                "99.9" : 0.712318873937677,
+                "99.99" : 0.712318873937677,
+                "99.999" : 0.712318873937677,
+                "99.9999" : 0.712318873937677,
+                "100.0" : 0.712318873937677
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7062458828510939,
+                    0.708880409122807,
+                    0.7103946322081576,
+                    0.712157094432699,
+                    0.712318873937677
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 3.5159438708155206,
+            "scoreError" : 0.3433949887900117,
+            "scoreConfidence" : [
+                3.172548882025509,
+                3.8593388596055322
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.3635343289036546,
+                "50.0" : 3.5391744140350876,
+                "90.0" : 3.5994919642857144,
+                "95.0" : 3.5994919642857144,
+                "99.0" : 3.5994919642857144,
+                "99.9" : 3.5994919642857144,
+                "99.99" : 3.5994919642857144,
+                "99.999" : 3.5994919642857144,
+                "99.9999" : 3.5994919642857144,
+                "100.0" : 3.5994919642857144
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.5391744140350876,
+                    3.535474356643357,
+                    3.5994919642857144,
+                    3.3635343289036546,
+                    3.54204429020979
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1.2660767135267117,
+            "scoreError" : 0.07592299111016293,
+            "scoreConfidence" : [
+                1.1901537224165488,
+                1.3419997046368746
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2413780233702336,
+                "50.0" : 1.2765713914141414,
+                "90.0" : 1.2827724720812184,
+                "95.0" : 1.2827724720812184,
+                "99.0" : 1.2827724720812184,
+                "99.9" : 1.2827724720812184,
+                "99.99" : 1.2827724720812184,
+                "99.999" : 1.2827724720812184,
+                "99.9999" : 1.2827724720812184,
+                "100.0" : 1.2827724720812184
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.2814593954081632,
+                    1.2413780233702336,
+                    1.2482022853598014,
+                    1.2827724720812184,
+                    1.2765713914141414
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 3.230529721956125,
+            "scoreError" : 0.04412927185478635,
+            "scoreConfidence" : [
+                3.1864004501013383,
+                3.2746589938109114
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.216241214057508,
+                "50.0" : 3.231373801916933,
+                "90.0" : 3.2429958187702264,
+                "95.0" : 3.2429958187702264,
+                "99.0" : 3.2429958187702264,
+                "99.9" : 3.2429958187702264,
+                "99.99" : 3.2429958187702264,
+                "99.999" : 3.2429958187702264,
+                "99.9999" : 3.2429958187702264,
+                "100.0" : 3.2429958187702264
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.216241214057508,
+                    3.221947184713376,
+                    3.2429958187702264,
+                    3.2400905903225805,
+                    3.231373801916933
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1.5417255192123207,
+            "scoreError" : 0.07271207387238705,
+            "scoreConfidence" : [
+                1.4690134453399337,
+                1.6144375930847077
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.5258229004524886,
+                "50.0" : 1.538985604261796,
+                "90.0" : 1.5736207165109035,
+                "95.0" : 1.5736207165109035,
+                "99.0" : 1.5736207165109035,
+                "99.9" : 1.5736207165109035,
+                "99.99" : 1.5736207165109035,
+                "99.999" : 1.5736207165109035,
+                "99.9999" : 1.5736207165109035,
+                "100.0" : 1.5736207165109035
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.538985604261796,
+                    1.5406111963190183,
+                    1.5258229004524886,
+                    1.5295871785173978,
+                    1.5736207165109035
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.6580662246194422,
+            "scoreError" : 0.09106119335225299,
+            "scoreConfidence" : [
+                0.5670050312671893,
+                0.7491274179716951
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6314197814070351,
+                "50.0" : 0.6559098126631854,
+                "90.0" : 0.6889065788751715,
+                "95.0" : 0.6889065788751715,
+                "99.0" : 0.6889065788751715,
+                "99.9" : 0.6889065788751715,
+                "99.99" : 0.6889065788751715,
+                "99.999" : 0.6889065788751715,
+                "99.9999" : 0.6889065788751715,
+                "100.0" : 0.6889065788751715
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.6314197814070351,
+                    0.6401791217335883,
+                    0.6559098126631854,
+                    0.6889065788751715,
+                    0.6739158284182306
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.1996878673381968,
+            "scoreError" : 0.007401459171592672,
+            "scoreConfidence" : [
+                0.1922864081666041,
+                0.20708932650978948
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.19733214723203768,
+                "50.0" : 0.19896547585114807,
+                "90.0" : 0.20221237217285945,
+                "95.0" : 0.20221237217285945,
+                "99.0" : 0.20221237217285945,
+                "99.9" : 0.20221237217285945,
+                "99.99" : 0.20221237217285945,
+                "99.999" : 0.20221237217285945,
+                "99.9999" : 0.20221237217285945,
+                "100.0" : 0.20221237217285945
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.20221237217285945,
+                    0.19733214723203768,
+                    0.19896547585114807,
+                    0.19892045161290323,
+                    0.2010088898220356
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 0.7502920745639743,
+            "scoreError" : 0.02627145623524466,
+            "scoreConfidence" : [
+                0.7240206183287297,
+                0.7765635307992189
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7399560036791759,
+                "50.0" : 0.7516192705530643,
+                "90.0" : 0.7586092365428355,
+                "95.0" : 0.7586092365428355,
+                "99.0" : 0.7586092365428355,
+                "99.9" : 0.7586092365428355,
+                "99.99" : 0.7586092365428355,
+                "99.999" : 0.7586092365428355,
+                "99.9999" : 0.7586092365428355,
+                "100.0" : 0.7586092365428355
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7486153081525804,
+                    0.7399560036791759,
+                    0.7586092365428355,
+                    0.7516192705530643,
+                    0.7526605538922155
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 0.2979344095067092,
+            "scoreError" : 0.007944317757447574,
+            "scoreConfidence" : [
+                0.2899900917492616,
+                0.30587872726415677
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.29595569994093324,
+                "50.0" : 0.2970807367952522,
+                "90.0" : 0.30024262007168456,
+                "95.0" : 0.30024262007168456,
+                "99.0" : 0.30024262007168456,
+                "99.9" : 0.30024262007168456,
+                "99.99" : 0.30024262007168456,
+                "99.999" : 0.30024262007168456,
+                "99.9999" : 0.30024262007168456,
+                "100.0" : 0.30024262007168456
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.30024262007168456,
+                    0.2970807367952522,
+                    0.3000561319402985,
+                    0.29595569994093324,
+                    0.29633685878537736
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 0.7728151696830118,
+            "scoreError" : 0.004593387694527363,
+            "scoreConfidence" : [
+                0.7682217819884845,
+                0.7774085573775391
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7718624328472755,
+                "50.0" : 0.7723900878274268,
+                "90.0" : 0.7748945493066256,
+                "95.0" : 0.7748945493066256,
+                "99.0" : 0.7748945493066256,
+                "99.9" : 0.7748945493066256,
+                "99.99" : 0.7748945493066256,
+                "99.999" : 0.7748945493066256,
+                "99.9999" : 0.7748945493066256,
+                "100.0" : 0.7748945493066256
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7748945493066256,
+                    0.7718624328472755,
+                    0.7723347484567902,
+                    0.7725940299769408,
+                    0.7723900878274268
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 0.3997862080499229,
+            "scoreError" : 0.006235023944809079,
+            "scoreConfidence" : [
+                0.3935511841051138,
+                0.40602123199473195
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.39774510288880094,
+                "50.0" : 0.3999895877437326,
+                "90.0" : 0.4018006762589928,
+                "95.0" : 0.4018006762589928,
+                "99.0" : 0.4018006762589928,
+                "99.9" : 0.4018006762589928,
+                "99.99" : 0.4018006762589928,
+                "99.999" : 0.4018006762589928,
+                "99.9999" : 0.4018006762589928,
+                "100.0" : 0.4018006762589928
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.3986475352894528,
+                    0.39774510288880094,
+                    0.3999895877437326,
+                    0.4018006762589928,
+                    0.4007481380686353
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.9798811575160264,
+            "scoreError" : 0.04385023305002646,
+            "scoreConfidence" : [
+                1.936030924466,
+                2.023731390566053
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.9689082681017613,
+                "50.0" : 1.9789142786561265,
+                "90.0" : 1.9978883359840953,
+                "95.0" : 1.9978883359840953,
+                "99.0" : 1.9978883359840953,
+                "99.9" : 1.9978883359840953,
+                "99.99" : 1.9978883359840953,
+                "99.999" : 1.9978883359840953,
+                "99.9999" : 1.9978883359840953,
+                "100.0" : 1.9978883359840953
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.9689082681017613,
+                    1.971616749019608,
+                    1.9789142786561265,
+                    1.9820781558185405,
+                    1.9978883359840953
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.7200825618277186,
+            "scoreError" : 0.023025244207709437,
+            "scoreConfidence" : [
+                0.6970573176200091,
+                0.743107806035428
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7114229773531493,
+                "50.0" : 0.7200382268485284,
+                "90.0" : 0.7263811112716763,
+                "95.0" : 0.7263811112716763,
+                "99.0" : 0.7263811112716763,
+                "99.9" : 0.7263811112716763,
+                "99.99" : 0.7263811112716763,
+                "99.999" : 0.7263811112716763,
+                "99.9999" : 0.7263811112716763,
+                "100.0" : 0.7263811112716763
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7177168686652391,
+                    0.7114229773531493,
+                    0.7200382268485284,
+                    0.7263811112716763,
+                    0.724853625
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 2.8330283465009027,
+            "scoreError" : 0.13643724999562093,
+            "scoreConfidence" : [
+                2.6965910965052817,
+                2.9694655964965238
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.794178702777778,
+                "50.0" : 2.8283219803370785,
+                "90.0" : 2.881569842406877,
+                "95.0" : 2.881569842406877,
+                "99.0" : 2.881569842406877,
+                "99.9" : 2.881569842406877,
+                "99.99" : 2.881569842406877,
+                "99.999" : 2.881569842406877,
+                "99.9999" : 2.881569842406877,
+                "100.0" : 2.881569842406877
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.8068538774373257,
+                    2.794178702777778,
+                    2.8542173295454547,
+                    2.8283219803370785,
+                    2.881569842406877
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1.0183831000041728,
+            "scoreError" : 0.08350190273835055,
+            "scoreConfidence" : [
+                0.9348811972658222,
+                1.1018850027425233
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.9893779527559056,
+                "50.0" : 1.0264929703476482,
+                "90.0" : 1.0373377192982456,
+                "95.0" : 1.0373377192982456,
+                "99.0" : 1.0373377192982456,
+                "99.9" : 1.0373377192982456,
+                "99.99" : 1.0373377192982456,
+                "99.999" : 1.0373377192982456,
+                "99.9999" : 1.0373377192982456,
+                "100.0" : 1.0373377192982456
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.0018497332667333,
+                    0.9893779527559056,
+                    1.0373377192982456,
+                    1.0368571243523317,
+                    1.0264929703476482
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 3.0088438316402306,
+            "scoreError" : 0.08468227075879094,
+            "scoreConfidence" : [
+                2.9241615608814397,
+                3.0935261023990215
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.978934665680473,
+                "50.0" : 3.0092282358208955,
+                "90.0" : 3.0394181782477343,
+                "95.0" : 3.0394181782477343,
+                "99.0" : 3.0394181782477343,
+                "99.9" : 3.0394181782477343,
+                "99.99" : 3.0394181782477343,
+                "99.999" : 3.0394181782477343,
+                "99.9999" : 3.0394181782477343,
+                "100.0" : 3.0394181782477343
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.001090797014925,
+                    2.978934665680473,
+                    3.0092282358208955,
+                    3.015547281437126,
+                    3.0394181782477343
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1.597377402775154,
+            "scoreError" : 0.14341717261075027,
+            "scoreConfidence" : [
+                1.4539602301644037,
+                1.7407945753859042
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.567748507788162,
+                "50.0" : 1.5729416015625,
+                "90.0" : 1.6456518003273322,
+                "95.0" : 1.6456518003273322,
+                "99.0" : 1.6456518003273322,
+                "99.9" : 1.6456518003273322,
+                "99.99" : 1.6456518003273322,
+                "99.999" : 1.6456518003273322,
+                "99.9999" : 1.6456518003273322,
+                "100.0" : 1.6456518003273322
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.567748507788162,
+                    1.6456518003273322,
+                    1.5708906326530612,
+                    1.5729416015625,
+                    1.6296544715447154
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.004229708657799,
+            "scoreError" : 0.04282501047309141,
+            "scoreConfidence" : [
+                0.9614046981847075,
+                1.0470547191308903
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.9899460305118111,
+                "50.0" : 1.00222810667996,
+                "90.0" : 1.0198246609137056,
+                "95.0" : 1.0198246609137056,
+                "99.0" : 1.0198246609137056,
+                "99.9" : 1.0198246609137056,
+                "99.99" : 1.0198246609137056,
+                "99.999" : 1.0198246609137056,
+                "99.9999" : 1.0198246609137056,
+                "100.0" : 1.0198246609137056
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.00222810667996,
+                    0.9899460305118111,
+                    0.9999228797216699,
+                    1.0092268654618475,
+                    1.0198246609137056
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.37297127581918016,
+            "scoreError" : 0.01594784997904608,
+            "scoreConfidence" : [
+                0.3570234258401341,
+                0.38891912579822624
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3683275560867966,
+                "50.0" : 0.37122361225997047,
+                "90.0" : 0.37898212740294007,
+                "95.0" : 0.37898212740294007,
+                "99.0" : 0.37898212740294007,
+                "99.9" : 0.37898212740294007,
+                "99.99" : 0.37898212740294007,
+                "99.999" : 0.37898212740294007,
+                "99.9999" : 0.37898212740294007,
+                "100.0" : 0.37898212740294007
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.37513516791044776,
+                    0.3683275560867966,
+                    0.3711879154357459,
+                    0.37122361225997047,
+                    0.37898212740294007
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 1.4938258336774493,
+            "scoreError" : 0.09154442455268981,
+            "scoreConfidence" : [
+                1.4022814091247595,
+                1.585370258230139
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.4631617601744187,
+                "50.0" : 1.5005918158682634,
+                "90.0" : 1.5184340015128592,
+                "95.0" : 1.5184340015128592,
+                "99.0" : 1.5184340015128592,
+                "99.9" : 1.5184340015128592,
+                "99.99" : 1.5184340015128592,
+                "99.999" : 1.5184340015128592,
+                "99.9999" : 1.5184340015128592,
+                "100.0" : 1.5184340015128592
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.5005918158682634,
+                    1.4631617601744187,
+                    1.5184340015128592,
+                    1.511758709774436,
+                    1.4751828810572687
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 0.5359701512247936,
+            "scoreError" : 0.02284709796205945,
+            "scoreConfidence" : [
+                0.5131230532627342,
+                0.558817249186853
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.5311979001584786,
+                "50.0" : 0.5339340218666667,
+                "90.0" : 0.5463131336956522,
+                "95.0" : 0.5463131336956522,
+                "99.0" : 0.5463131336956522,
+                "99.9" : 0.5463131336956522,
+                "99.99" : 0.5463131336956522,
+                "99.999" : 0.5463131336956522,
+                "99.9999" : 0.5463131336956522,
+                "100.0" : 0.5463131336956522
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.5336228105095542,
+                    0.5311979001584786,
+                    0.5339340218666667,
+                    0.5463131336956522,
+                    0.534782889893617
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 1.5345112274874364,
+            "scoreError" : 0.04059325026633796,
+            "scoreConfidence" : [
+                1.4939179772210984,
+                1.5751044777537744
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.5201540151057402,
+                "50.0" : 1.5364362557427258,
+                "90.0" : 1.5490185892307693,
+                "95.0" : 1.5490185892307693,
+                "99.0" : 1.5490185892307693,
+                "99.9" : 1.5490185892307693,
+                "99.99" : 1.5490185892307693,
+                "99.999" : 1.5490185892307693,
+                "99.9999" : 1.5490185892307693,
+                "100.0" : 1.5490185892307693
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.5201540151057402,
+                    1.536796125382263,
+                    1.5364362557427258,
+                    1.5490185892307693,
+                    1.5301511519756839
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/temurin-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 0.7835089589391029,
+            "scoreError" : 0.025569279584857066,
+            "scoreConfidence" : [
+                0.7579396793542458,
+                0.80907823852396
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7744296995377504,
+                "50.0" : 0.7867103223787167,
+                "90.0" : 0.789093079277865,
+                "95.0" : 0.789093079277865,
+                "99.0" : 0.789093079277865,
+                "99.9" : 0.789093079277865,
+                "99.99" : 0.789093079277865,
+                "99.999" : 0.789093079277865,
+                "99.9999" : 0.789093079277865,
+                "100.0" : 0.789093079277865
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7785340785992217,
+                    0.7867103223787167,
+                    0.789093079277865,
+                    0.7887776149019607,
+                    0.7744296995377504
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

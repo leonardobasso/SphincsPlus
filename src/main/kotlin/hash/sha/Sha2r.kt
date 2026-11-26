@@ -1,9 +1,10 @@
-package org.example.hash
+package hash.sha
 
 import org.bouncycastle.crypto.digests.SHA256Digest
 import org.bouncycastle.crypto.digests.SHA512Digest
 import org.bouncycastle.crypto.generators.MGF1BytesGenerator
 import org.bouncycastle.crypto.params.MGFParameters
+import org.example.hash.HashInterface
 import org.example.utils.classes.Address
 import org.example.utils.classes.PublicKey
 import java.security.MessageDigest
@@ -129,20 +130,28 @@ class Sha2r(
     override fun hashTl(
         PKSeed: UByteArray, address: Address, msg: Array<UByteArray>
     ): UByteArray {
-        mdX.reset()
-
+        val blockSize = msg[0].size
+        val totalSize = msg.size * blockSize
         val comp = address.compress()
+        val mask = generateMask(PKSeed, comp, totalSize, mgfX)
 
+        mdX.reset()
         mdX.update(PKSeed)
         mdX.update(padX)
         mdX.update(comp)
 
-        val mask = generateMask(PKSeed, comp, msg[0].size, mgfX)
-        msg.forEach { m -> mdX.update(maskMessage(m, mask)) }
+        for (i in msg.indices) {
+            val offset = i * blockSize
+            val currentBlock = msg[i]
+            val maskedBlock = ByteArray(blockSize) { j ->
+                currentBlock[j].toByte() xor mask[offset + j]
+            }
+            mdX.update(maskedBlock)
+        }
 
         return mdX.digest().copyOf(n).toUByteArray()
-
     }
+
 
     override fun hashH(
         PKSeed: UByteArray, address: Address, msg: UByteArray
@@ -183,11 +192,10 @@ class Sha2r(
         mdX.update(publicKey.root)
         mdX.update(message)
 
-        val len = m
-        val out = ByteArray(len)
+        val out = ByteArray(m)
 
         mgf64.init(MGFParameters(r.asByteArray() + publicKey.seed.asByteArray() + mdX.digest()))
-        mgf64.generateBytes(out, 0, len)
+        mgf64.generateBytes(out, 0, m)
 
         return out.toUByteArray()
 

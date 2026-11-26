@@ -1,0 +1,4252 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.2805145471108093,
+            "scoreError" : 0.01028494418063747,
+            "scoreConfidence" : [
+                1.2702296029301718,
+                1.2907994912914467
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2780754447268108,
+                "50.0" : 1.2799976679389313,
+                "90.0" : 1.2841934481434059,
+                "95.0" : 1.2841934481434059,
+                "99.0" : 1.2841934481434059,
+                "99.9" : 1.2841934481434059,
+                "99.99" : 1.2841934481434059,
+                "99.999" : 1.2841934481434059,
+                "99.9999" : 1.2841934481434059,
+                "100.0" : 1.2841934481434059
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.282217580357143,
+                    1.2799976679389313,
+                    1.2780754447268108,
+                    1.2780885943877551,
+                    1.2841934481434059
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 75.34967201428572,
+            "scoreError" : 0.5856135357514014,
+            "scoreConfidence" : [
+                74.76405847853431,
+                75.93528555003712
+            ],
+            "scorePercentiles" : {
+                "0.0" : 75.20321128571429,
+                "50.0" : 75.30528571428572,
+                "90.0" : 75.59184821428572,
+                "95.0" : 75.59184821428572,
+                "99.0" : 75.59184821428572,
+                "99.9" : 75.59184821428572,
+                "99.99" : 75.59184821428572,
+                "99.999" : 75.59184821428572,
+                "99.9999" : 75.59184821428572,
+                "100.0" : 75.59184821428572
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    75.30528571428572,
+                    75.25644942857143,
+                    75.20321128571429,
+                    75.39156542857143,
+                    75.59184821428572
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 2.012074958943903,
+            "scoreError" : 0.01004538455292022,
+            "scoreConfidence" : [
+                2.002029574390983,
+                2.022120343496823
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.008870259481038,
+                "50.0" : 2.011490834,
+                "90.0" : 2.015849615230461,
+                "95.0" : 2.015849615230461,
+                "99.0" : 2.015849615230461,
+                "99.9" : 2.015849615230461,
+                "99.99" : 2.015849615230461,
+                "99.999" : 2.015849615230461,
+                "99.9999" : 2.015849615230461,
+                "100.0" : 2.015849615230461
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.010995082,
+                    2.008870259481038,
+                    2.013169004008016,
+                    2.015849615230461,
+                    2.011490834
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 132.1243375,
+            "scoreError" : 0.7809740994324136,
+            "scoreConfidence" : [
+                131.34336340056757,
+                132.90531159943242
+            ],
+            "scorePercentiles" : {
+                "0.0" : 131.888546875,
+                "50.0" : 132.057026,
+                "90.0" : 132.405229125,
+                "95.0" : 132.405229125,
+                "99.0" : 132.405229125,
+                "99.9" : 132.405229125,
+                "99.99" : 132.405229125,
+                "99.999" : 132.405229125,
+                "99.9999" : 132.405229125,
+                "100.0" : 132.405229125
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    132.057026,
+                    132.247833375,
+                    132.405229125,
+                    132.023052125,
+                    131.888546875
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 4.999607268824196,
+            "scoreError" : 0.010039171869434637,
+            "scoreConfidence" : [
+                4.989568096954761,
+                5.009646440693631
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.995967248756219,
+                "50.0" : 4.998949673267327,
+                "90.0" : 5.00263515920398,
+                "95.0" : 5.00263515920398,
+                "99.0" : 5.00263515920398,
+                "99.9" : 5.00263515920398,
+                "99.99" : 5.00263515920398,
+                "99.999" : 5.00263515920398,
+                "99.9999" : 5.00263515920398,
+                "100.0" : 5.00263515920398
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    4.998949673267327,
+                    5.001571104477612,
+                    4.998913158415841,
+                    4.995967248756219,
+                    5.00263515920398
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 79.5858512923077,
+            "scoreError" : 0.20433280769164047,
+            "scoreConfidence" : [
+                79.38151848461605,
+                79.79018409999934
+            ],
+            "scorePercentiles" : {
+                "0.0" : 79.52217307692308,
+                "50.0" : 79.57216346153847,
+                "90.0" : 79.66689746153847,
+                "95.0" : 79.66689746153847,
+                "99.0" : 79.66689746153847,
+                "99.9" : 79.66689746153847,
+                "99.99" : 79.66689746153847,
+                "99.999" : 79.66689746153847,
+                "99.9999" : 79.66689746153847,
+                "100.0" : 79.66689746153847
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    79.52217307692308,
+                    79.57216346153847,
+                    79.66689746153847,
+                    79.59894230769231,
+                    79.56908015384616
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.3840251382361423,
+            "scoreError" : 0.0016833253577212266,
+            "scoreConfidence" : [
+                0.3823418128784211,
+                0.3857084635938635
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.38341221700991607,
+                "50.0" : 0.38398515087853324,
+                "90.0" : 0.3845681529592621,
+                "95.0" : 0.3845681529592621,
+                "99.0" : 0.3845681529592621,
+                "99.9" : 0.3845681529592621,
+                "99.99" : 0.3845681529592621,
+                "99.999" : 0.3845681529592621,
+                "99.9999" : 0.3845681529592621,
+                "100.0" : 0.3845681529592621
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.38398515087853324,
+                    0.3838724308693987,
+                    0.3845681529592621,
+                    0.3842877394636015,
+                    0.38341221700991607
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 22.31041099980676,
+            "scoreError" : 0.10922184033244396,
+            "scoreConfidence" : [
+                22.201189159474314,
+                22.419632840139204
+            ],
+            "scorePercentiles" : {
+                "0.0" : 22.269116666666665,
+                "50.0" : 22.308988888888887,
+                "90.0" : 22.3421324,
+                "95.0" : 22.3421324,
+                "99.0" : 22.3421324,
+                "99.9" : 22.3421324,
+                "99.99" : 22.3421324,
+                "99.999" : 22.3421324,
+                "99.9999" : 22.3421324,
+                "100.0" : 22.3421324
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    22.30100454347826,
+                    22.308988888888887,
+                    22.3421324,
+                    22.3308125,
+                    22.269116666666665
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 0.45197996617640274,
+            "scoreError" : 0.0018074212979333328,
+            "scoreConfidence" : [
+                0.4501725448784694,
+                0.45378738747433606
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.45126642010771995,
+                "50.0" : 0.45194855350719426,
+                "90.0" : 0.45252063619990995,
+                "95.0" : 0.45252063619990995,
+                "99.0" : 0.45252063619990995,
+                "99.9" : 0.45252063619990995,
+                "99.99" : 0.45252063619990995,
+                "99.999" : 0.45252063619990995,
+                "99.9999" : 0.45252063619990995,
+                "100.0" : 0.45252063619990995
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.4519118893884892,
+                    0.45126642010771995,
+                    0.45194855350719426,
+                    0.4522523316787004,
+                    0.45252063619990995
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 31.771551825,
+            "scoreError" : 0.4819247405584716,
+            "scoreConfidence" : [
+                31.289627084441527,
+                32.25347656555847
+            ],
+            "scorePercentiles" : {
+                "0.0" : 31.62794140625,
+                "50.0" : 31.73171746875,
+                "90.0" : 31.9112825625,
+                "95.0" : 31.9112825625,
+                "99.0" : 31.9112825625,
+                "99.9" : 31.9112825625,
+                "99.99" : 31.9112825625,
+                "99.999" : 31.9112825625,
+                "99.9999" : 31.9112825625,
+                "100.0" : 31.9112825625
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    31.6935,
+                    31.8933176875,
+                    31.9112825625,
+                    31.62794140625,
+                    31.73171746875
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 1.2248303646880563,
+            "scoreError" : 0.0019034104496716846,
+            "scoreConfidence" : [
+                1.2229269542383845,
+                1.226733775137728
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2241948682926829,
+                "50.0" : 1.2247446002444988,
+                "90.0" : 1.2254240611995104,
+                "95.0" : 1.2254240611995104,
+                "99.0" : 1.2254240611995104,
+                "99.9" : 1.2254240611995104,
+                "99.99" : 1.2254240611995104,
+                "99.999" : 1.2254240611995104,
+                "99.9999" : 1.2254240611995104,
+                "100.0" : 1.2254240611995104
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.2247446002444988,
+                    1.2252147283800243,
+                    1.2254240611995104,
+                    1.2245735653235654,
+                    1.2241948682926829
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 18.873362053668764,
+            "scoreError" : 0.1974144435293301,
+            "scoreConfidence" : [
+                18.675947610139435,
+                19.070776497198093
+            ],
+            "scorePercentiles" : {
+                "0.0" : 18.818162037037037,
+                "50.0" : 18.882162037037038,
+                "90.0" : 18.93525549056604,
+                "95.0" : 18.93525549056604,
+                "99.0" : 18.93525549056604,
+                "99.9" : 18.93525549056604,
+                "99.99" : 18.93525549056604,
+                "99.999" : 18.93525549056604,
+                "99.9999" : 18.93525549056604,
+                "100.0" : 18.93525549056604
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    18.824152777777776,
+                    18.907077925925925,
+                    18.93525549056604,
+                    18.818162037037037,
+                    18.882162037037038
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.7109975218183702,
+            "scoreError" : 0.06548263617719097,
+            "scoreConfidence" : [
+                1.6455148856411792,
+                1.7764801579955611
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.6971744923857868,
+                "50.0" : 1.7038900423728813,
+                "90.0" : 1.7393861747404844,
+                "95.0" : 1.7393861747404844,
+                "99.0" : 1.7393861747404844,
+                "99.9" : 1.7393861747404844,
+                "99.99" : 1.7393861747404844,
+                "99.999" : 1.7393861747404844,
+                "99.9999" : 1.7393861747404844,
+                "100.0" : 1.7393861747404844
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.7038900423728813,
+                    1.7393861747404844,
+                    1.7136499148211244,
+                    1.6971744923857868,
+                    1.7008869847715735
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 102.52807668,
+            "scoreError" : 0.35945578509143006,
+            "scoreConfidence" : [
+                102.16862089490857,
+                102.88753246509143
+            ],
+            "scorePercentiles" : {
+                "0.0" : 102.3752792,
+                "50.0" : 102.554275,
+                "90.0" : 102.6060375,
+                "95.0" : 102.6060375,
+                "99.0" : 102.6060375,
+                "99.9" : 102.6060375,
+                "99.99" : 102.6060375,
+                "99.999" : 102.6060375,
+                "99.9999" : 102.6060375,
+                "100.0" : 102.6060375
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    102.5946,
+                    102.5101917,
+                    102.554275,
+                    102.6060375,
+                    102.3752792
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 2.4175653372818466,
+            "scoreError" : 0.012049031814790237,
+            "scoreConfidence" : [
+                2.4055163054670565,
+                2.4296143690966368
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.414900978417266,
+                "50.0" : 2.415755496402878,
+                "90.0" : 2.421713341346154,
+                "95.0" : 2.421713341346154,
+                "99.0" : 2.421713341346154,
+                "99.9" : 2.421713341346154,
+                "99.99" : 2.421713341346154,
+                "99.999" : 2.421713341346154,
+                "99.9999" : 2.421713341346154,
+                "100.0" : 2.421713341346154
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.421713341346154,
+                    2.414900978417266,
+                    2.415755496402878,
+                    2.420129630434783,
+                    2.4153272398081533
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 153.0813274,
+            "scoreError" : 7.116348871425963,
+            "scoreConfidence" : [
+                145.96497852857402,
+                160.19767627142596
+            ],
+            "scorePercentiles" : {
+                "0.0" : 152.04621428571429,
+                "50.0" : 152.27854757142856,
+                "90.0" : 156.37436314285713,
+                "95.0" : 156.37436314285713,
+                "99.0" : 156.37436314285713,
+                "99.9" : 156.37436314285713,
+                "99.99" : 156.37436314285713,
+                "99.999" : 156.37436314285713,
+                "99.9999" : 156.37436314285713,
+                "100.0" : 156.37436314285713
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    156.37436314285713,
+                    152.27854757142856,
+                    152.207,
+                    152.500512,
+                    152.04621428571429
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 6.29342432375,
+            "scoreError" : 0.02210275472217143,
+            "scoreConfidence" : [
+                6.271321569027829,
+                6.315527078472171
+            ],
+            "scorePercentiles" : {
+                "0.0" : 6.28597734375,
+                "50.0" : 6.29422135625,
+                "90.0" : 6.3016341125,
+                "95.0" : 6.3016341125,
+                "99.0" : 6.3016341125,
+                "99.9" : 6.3016341125,
+                "99.99" : 6.3016341125,
+                "99.999" : 6.3016341125,
+                "99.9999" : 6.3016341125,
+                "100.0" : 6.3016341125
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    6.3016341125,
+                    6.29422135625,
+                    6.29452604375,
+                    6.2907627625,
+                    6.28597734375
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 100.95605914000001,
+            "scoreError" : 1.2881587254372184,
+            "scoreConfidence" : [
+                99.6679004145628,
+                102.24421786543722
+            ],
+            "scorePercentiles" : {
+                "0.0" : 100.6809708,
+                "50.0" : 100.8417958,
+                "90.0" : 101.5383667,
+                "95.0" : 101.5383667,
+                "99.0" : 101.5383667,
+                "99.9" : 101.5383667,
+                "99.99" : 101.5383667,
+                "99.999" : 101.5383667,
+                "99.9999" : 101.5383667,
+                "100.0" : 101.5383667
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    101.5383667,
+                    100.8417958,
+                    100.8842333,
+                    100.8349291,
+                    100.6809708
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.9340573051613197,
+            "scoreError" : 0.18599483613089465,
+            "scoreConfidence" : [
+                0.7480624690304251,
+                1.1200521412922144
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.9088250452079566,
+                "50.0" : 0.9142054927272727,
+                "90.0" : 1.0202935779816513,
+                "95.0" : 1.0202935779816513,
+                "99.0" : 1.0202935779816513,
+                "99.9" : 1.0202935779816513,
+                "99.99" : 1.0202935779816513,
+                "99.999" : 1.0202935779816513,
+                "99.9999" : 1.0202935779816513,
+                "100.0" : 1.0202935779816513
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.9142054927272727,
+                    0.9104622201086956,
+                    0.9088250452079566,
+                    0.9165001897810219,
+                    1.0202935779816513
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 54.55260001052632,
+            "scoreError" : 1.551322894190759,
+            "scoreConfidence" : [
+                53.00127711633556,
+                56.10392290471708
+            ],
+            "scorePercentiles" : {
+                "0.0" : 54.16914694736842,
+                "50.0" : 54.42009210526316,
+                "90.0" : 55.125861842105266,
+                "95.0" : 55.125861842105266,
+                "99.0" : 55.125861842105266,
+                "99.9" : 55.125861842105266,
+                "99.99" : 55.125861842105266,
+                "99.999" : 55.125861842105266,
+                "99.9999" : 55.125861842105266,
+                "100.0" : 55.125861842105266
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    54.42009210526316,
+                    54.80176536842105,
+                    54.16914694736842,
+                    54.24613378947368,
+                    55.125861842105266
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 1.3089181170855384,
+            "scoreError" : 0.00961798972648271,
+            "scoreConfidence" : [
+                1.2993001273590556,
+                1.3185361068120212
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.3057914506493506,
+                "50.0" : 1.310588222946545,
+                "90.0" : 1.3109146571056063,
+                "95.0" : 1.3109146571056063,
+                "99.0" : 1.3109146571056063,
+                "99.9" : 1.3109146571056063,
+                "99.99" : 1.3109146571056063,
+                "99.999" : 1.3109146571056063,
+                "99.9999" : 1.3109146571056063,
+                "100.0" : 1.3109146571056063
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.310680120261438,
+                    1.310588222946545,
+                    1.3109146571056063,
+                    1.3057914506493506,
+                    1.306616134464752
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 81.77598134615384,
+            "scoreError" : 8.520588839428374,
+            "scoreConfidence" : [
+                73.25539250672547,
+                90.29657018558221
+            ],
+            "scorePercentiles" : {
+                "0.0" : 79.56961861538461,
+                "50.0" : 82.12787815384615,
+                "90.0" : 84.8906215,
+                "95.0" : 84.8906215,
+                "99.0" : 84.8906215,
+                "99.9" : 84.8906215,
+                "99.99" : 84.8906215,
+                "99.999" : 84.8906215,
+                "99.9999" : 84.8906215,
+                "100.0" : 84.8906215
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    82.57741984615384,
+                    82.12787815384615,
+                    79.56961861538461,
+                    79.71436861538461,
+                    84.8906215
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 3.2806728340449616,
+            "scoreError" : 0.004229060391005247,
+            "scoreConfidence" : [
+                3.2764437736539564,
+                3.2849018944359667
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.2792618078175897,
+                "50.0" : 3.2804557557003258,
+                "90.0" : 3.2822730885245903,
+                "95.0" : 3.2822730885245903,
+                "99.0" : 3.2822730885245903,
+                "99.9" : 3.2822730885245903,
+                "99.99" : 3.2822730885245903,
+                "99.999" : 3.2822730885245903,
+                "99.9999" : 3.2822730885245903,
+                "100.0" : 3.2822730885245903
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.2792618078175897,
+                    3.2822730885245903,
+                    3.280350977198697,
+                    3.2810225409836065,
+                    3.2804557557003258
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.keygen",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 52.77581334,
+            "scoreError" : 0.10215155177986371,
+            "scoreConfidence" : [
+                52.67366178822014,
+                52.87796489177986
+            ],
+            "scorePercentiles" : {
+                "0.0" : 52.7482354,
+                "50.0" : 52.76828125,
+                "90.0" : 52.81766045,
+                "95.0" : 52.81766045,
+                "99.0" : 52.81766045,
+                "99.9" : 52.81766045,
+                "99.99" : 52.81766045,
+                "99.999" : 52.81766045,
+                "99.9999" : 52.81766045,
+                "100.0" : 52.81766045
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    52.76828125,
+                    52.81766045,
+                    52.783025,
+                    52.7482354,
+                    52.7618646
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 27.812444156606603,
+            "scoreError" : 0.15922623841333666,
+            "scoreConfidence" : [
+                27.653217918193267,
+                27.971670395019938
+            ],
+            "scorePercentiles" : {
+                "0.0" : 27.769905405405407,
+                "50.0" : 27.8127905,
+                "90.0" : 27.86887847222222,
+                "95.0" : 27.86887847222222,
+                "99.0" : 27.86887847222222,
+                "99.9" : 27.86887847222222,
+                "99.99" : 27.86887847222222,
+                "99.999" : 27.86887847222222,
+                "99.9999" : 27.86887847222222,
+                "100.0" : 27.86887847222222
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    27.769905405405407,
+                    27.8127905,
+                    27.86887847222222,
+                    27.83484910810811,
+                    27.7757972972973
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 608.8654999000001,
+            "scoreError" : 4.033745922154556,
+            "scoreConfidence" : [
+                604.8317539778456,
+                612.8992458221547
+            ],
+            "scorePercentiles" : {
+                "0.0" : 607.889375,
+                "50.0" : 608.647479,
+                "90.0" : 610.545708,
+                "95.0" : 610.545708,
+                "99.0" : 610.545708,
+                "99.9" : 610.545708,
+                "99.99" : 610.545708,
+                "99.999" : 610.545708,
+                "99.9999" : 610.545708,
+                "100.0" : 610.545708
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    607.889375,
+                    608.14925,
+                    609.0956875,
+                    608.647479,
+                    610.545708
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 55.857762642690055,
+            "scoreError" : 0.4805113874073955,
+            "scoreConfidence" : [
+                55.37725125528266,
+                56.33827403009745
+            ],
+            "scorePercentiles" : {
+                "0.0" : 55.698335666666665,
+                "50.0" : 55.8445,
+                "90.0" : 55.99821761111111,
+                "95.0" : 55.99821761111111,
+                "99.0" : 55.99821761111111,
+                "99.9" : 55.99821761111111,
+                "99.99" : 55.99821761111111,
+                "99.999" : 55.99821761111111,
+                "99.9999" : 55.99821761111111,
+                "100.0" : 55.99821761111111
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    55.96456477777778,
+                    55.698335666666665,
+                    55.78319515789474,
+                    55.8445,
+                    55.99821761111111
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1273.8222086,
+            "scoreError" : 158.19455012410572,
+            "scoreConfidence" : [
+                1115.6276584758943,
+                1432.0167587241058
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1228.724125,
+                "50.0" : 1275.22875,
+                "90.0" : 1330.304459,
+                "95.0" : 1330.304459,
+                "99.0" : 1330.304459,
+                "99.9" : 1330.304459,
+                "99.99" : 1330.304459,
+                "99.999" : 1330.304459,
+                "99.9999" : 1330.304459,
+                "100.0" : 1330.304459
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1330.304459,
+                    1275.22875,
+                    1228.724125,
+                    1240.563625,
+                    1294.290084
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 106.44481581999999,
+            "scoreError" : 4.149455933518736,
+            "scoreConfidence" : [
+                102.29535988648125,
+                110.59427175351873
+            ],
+            "scorePercentiles" : {
+                "0.0" : 105.083425,
+                "50.0" : 106.4191625,
+                "90.0" : 107.9501292,
+                "95.0" : 107.9501292,
+                "99.0" : 107.9501292,
+                "99.9" : 107.9501292,
+                "99.99" : 107.9501292,
+                "99.999" : 107.9501292,
+                "99.9999" : 107.9501292,
+                "100.0" : 107.9501292
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    107.9501292,
+                    106.8945458,
+                    105.8768166,
+                    105.083425,
+                    106.4191625
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 990.1388416,
+            "scoreError" : 33.49192330895527,
+            "scoreConfidence" : [
+                956.6469182910447,
+                1023.6307649089553
+            ],
+            "scorePercentiles" : {
+                "0.0" : 976.118396,
+                "50.0" : 993.636896,
+                "90.0" : 998.262083,
+                "95.0" : 998.262083,
+                "99.0" : 998.262083,
+                "99.9" : 998.262083,
+                "99.99" : 998.262083,
+                "99.999" : 998.262083,
+                "99.9999" : 998.262083,
+                "100.0" : 998.262083
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    987.8079165,
+                    976.118396,
+                    993.636896,
+                    994.8689165,
+                    998.262083
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 10.396542979157429,
+            "scoreError" : 1.6276034959555736,
+            "scoreConfidence" : [
+                8.768939483201855,
+                12.024146475113003
+            ],
+            "scorePercentiles" : {
+                "0.0" : 10.002409247524753,
+                "50.0" : 10.238623323232323,
+                "90.0" : 11.097907505494506,
+                "95.0" : 11.097907505494506,
+                "99.0" : 11.097907505494506,
+                "99.9" : 11.097907505494506,
+                "99.99" : 11.097907505494506,
+                "99.999" : 11.097907505494506,
+                "99.9999" : 11.097907505494506,
+                "100.0" : 11.097907505494506
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    11.097907505494506,
+                    10.196775252525253,
+                    10.238623323232323,
+                    10.002409247524753,
+                    10.446999567010309
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 184.22354758571427,
+            "scoreError" : 45.1855918641524,
+            "scoreConfidence" : [
+                139.03795572156187,
+                229.40913944986667
+            ],
+            "scorePercentiles" : {
+                "0.0" : 166.87694642857142,
+                "50.0" : 183.035,
+                "90.0" : 198.34139583333334,
+                "95.0" : 198.34139583333334,
+                "99.0" : 198.34139583333334,
+                "99.9" : 198.34139583333334,
+                "99.99" : 198.34139583333334,
+                "99.999" : 198.34139583333334,
+                "99.9999" : 198.34139583333334,
+                "100.0" : 198.34139583333334
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    183.035,
+                    166.87694642857142,
+                    181.9930555,
+                    190.87134016666667,
+                    198.34139583333334
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 12.268965491683808,
+            "scoreError" : 0.19233317651706067,
+            "scoreConfidence" : [
+                12.076632315166748,
+                12.461298668200868
+            ],
+            "scorePercentiles" : {
+                "0.0" : 12.207241963855422,
+                "50.0" : 12.296161073170731,
+                "90.0" : 12.311694097560975,
+                "95.0" : 12.311694097560975,
+                "99.0" : 12.311694097560975,
+                "99.9" : 12.311694097560975,
+                "99.99" : 12.311694097560975,
+                "99.999" : 12.311694097560975,
+                "99.9999" : 12.311694097560975,
+                "100.0" : 12.311694097560975
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    12.296161073170731,
+                    12.311694097560975,
+                    12.207241963855422,
+                    12.222612445783133,
+                    12.30711787804878
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 334.99989304999997,
+            "scoreError" : 44.27647302896349,
+            "scoreConfidence" : [
+                290.7234200210365,
+                379.27636607896346
+            ],
+            "scorePercentiles" : {
+                "0.0" : 325.43527075,
+                "50.0" : 328.9450625,
+                "90.0" : 351.36291666666665,
+                "95.0" : 351.36291666666665,
+                "99.0" : 351.36291666666665,
+                "99.9" : 351.36291666666665,
+                "99.99" : 351.36291666666665,
+                "99.999" : 351.36291666666665,
+                "99.9999" : 351.36291666666665,
+                "100.0" : 351.36291666666665
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    328.9450625,
+                    326.482854,
+                    325.43527075,
+                    351.36291666666665,
+                    342.77336133333336
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 26.52003601511471,
+            "scoreError" : 0.5531251933633315,
+            "scoreConfidence" : [
+                25.966910821751377,
+                27.07316120847804
+            ],
+            "scorePercentiles" : {
+                "0.0" : 26.35003312820513,
+                "50.0" : 26.46126644736842,
+                "90.0" : 26.69524892105263,
+                "95.0" : 26.69524892105263,
+                "99.0" : 26.69524892105263,
+                "99.9" : 26.69524892105263,
+                "99.99" : 26.69524892105263,
+                "99.999" : 26.69524892105263,
+                "99.9999" : 26.69524892105263,
+                "100.0" : 26.69524892105263
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    26.451824578947367,
+                    26.35003312820513,
+                    26.69524892105263,
+                    26.641807,
+                    26.46126644736842
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 286.29364999999996,
+            "scoreError" : 15.808448270785973,
+            "scoreConfidence" : [
+                270.485201729214,
+                302.1020982707859
+            ],
+            "scorePercentiles" : {
+                "0.0" : 281.480896,
+                "50.0" : 288.049,
+                "90.0" : 290.966729,
+                "95.0" : 290.966729,
+                "99.0" : 290.966729,
+                "99.9" : 290.966729,
+                "99.99" : 290.966729,
+                "99.999" : 290.966729,
+                "99.9999" : 290.966729,
+                "100.0" : 290.966729
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    288.049,
+                    290.966729,
+                    288.4883645,
+                    282.4832605,
+                    281.480896
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 42.72648066969565,
+            "scoreError" : 4.994059554215596,
+            "scoreConfidence" : [
+                37.73242111548005,
+                47.72054022391124
+            ],
+            "scorePercentiles" : {
+                "0.0" : 41.54307168,
+                "50.0" : 42.61515625,
+                "90.0" : 44.88722104347826,
+                "95.0" : 44.88722104347826,
+                "99.0" : 44.88722104347826,
+                "99.9" : 44.88722104347826,
+                "99.99" : 44.88722104347826,
+                "99.999" : 44.88722104347826,
+                "99.9999" : 44.88722104347826,
+                "100.0" : 44.88722104347826
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    42.61515625,
+                    41.92497,
+                    44.88722104347826,
+                    42.661984375,
+                    41.54307168
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 785.4813417,
+            "scoreError" : 21.741629574064245,
+            "scoreConfidence" : [
+                763.7397121259357,
+                807.2229712740643
+            ],
+            "scorePercentiles" : {
+                "0.0" : 781.802271,
+                "50.0" : 783.019458,
+                "90.0" : 795.470271,
+                "95.0" : 795.470271,
+                "99.0" : 795.470271,
+                "99.9" : 795.470271,
+                "99.99" : 795.470271,
+                "99.999" : 795.470271,
+                "99.9999" : 795.470271,
+                "100.0" : 795.470271
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    784.1661045,
+                    782.948604,
+                    795.470271,
+                    783.019458,
+                    781.802271
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 62.46736271764705,
+            "scoreError" : 0.23263716848216473,
+            "scoreConfidence" : [
+                62.234725549164885,
+                62.69999988612921
+            ],
+            "scorePercentiles" : {
+                "0.0" : 62.37187988235294,
+                "50.0" : 62.477691176470586,
+                "90.0" : 62.537958294117644,
+                "95.0" : 62.537958294117644,
+                "99.0" : 62.537958294117644,
+                "99.9" : 62.537958294117644,
+                "99.99" : 62.537958294117644,
+                "99.999" : 62.537958294117644,
+                "99.9999" : 62.537958294117644,
+                "100.0" : 62.537958294117644
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    62.537958294117644,
+                    62.477691176470586,
+                    62.48661270588235,
+                    62.462671529411764,
+                    62.37187988235294
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1377.5652080000002,
+            "scoreError" : 9.816647187150242,
+            "scoreConfidence" : [
+                1367.74856081285,
+                1387.3818551871504
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1374.634583,
+                "50.0" : 1377.323542,
+                "90.0" : 1381.105583,
+                "95.0" : 1381.105583,
+                "99.0" : 1381.105583,
+                "99.9" : 1381.105583,
+                "99.99" : 1381.105583,
+                "99.999" : 1381.105583,
+                "99.9999" : 1381.105583,
+                "100.0" : 1381.105583
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1381.105583,
+                    1374.634583,
+                    1375.840416,
+                    1377.323542,
+                    1378.921916
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 126.72062395,
+            "scoreError" : 0.5240688964290855,
+            "scoreConfidence" : [
+                126.19655505357092,
+                127.24469284642909
+            ],
+            "scorePercentiles" : {
+                "0.0" : 126.5120625,
+                "50.0" : 126.7624635,
+                "90.0" : 126.861171875,
+                "95.0" : 126.861171875,
+                "99.0" : 126.861171875,
+                "99.9" : 126.861171875,
+                "99.99" : 126.861171875,
+                "99.999" : 126.861171875,
+                "99.9999" : 126.861171875,
+                "100.0" : 126.861171875
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    126.79984375,
+                    126.861171875,
+                    126.667578125,
+                    126.5120625,
+                    126.7624635
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1267.2416084000001,
+            "scoreError" : 47.43802637552089,
+            "scoreConfidence" : [
+                1219.8035820244793,
+                1314.679634775521
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1255.237708,
+                "50.0" : 1266.196709,
+                "90.0" : 1285.41275,
+                "95.0" : 1285.41275,
+                "99.0" : 1285.41275,
+                "99.9" : 1285.41275,
+                "99.99" : 1285.41275,
+                "99.999" : 1285.41275,
+                "99.9999" : 1285.41275,
+                "100.0" : 1285.41275
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1266.196709,
+                    1256.98025,
+                    1255.237708,
+                    1285.41275,
+                    1272.380625
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 23.27735916699621,
+            "scoreError" : 2.7771165168810557,
+            "scoreConfidence" : [
+                20.500242650115155,
+                26.054475683877264
+            ],
+            "scorePercentiles" : {
+                "0.0" : 22.6259426,
+                "50.0" : 22.945339954545453,
+                "90.0" : 24.187681547619047,
+                "95.0" : 24.187681547619047,
+                "99.0" : 24.187681547619047,
+                "99.9" : 24.187681547619047,
+                "99.99" : 24.187681547619047,
+                "99.999" : 24.187681547619047,
+                "99.9999" : 24.187681547619047,
+                "100.0" : 24.187681547619047
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    22.6259426,
+                    22.716159244444444,
+                    23.911672488372094,
+                    22.945339954545453,
+                    24.187681547619047
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 427.1651,
+            "scoreError" : 12.564797457474265,
+            "scoreConfidence" : [
+                414.60030254252575,
+                439.72989745747424
+            ],
+            "scorePercentiles" : {
+                "0.0" : 423.03619433333336,
+                "50.0" : 427.46290266666665,
+                "90.0" : 430.32580566666667,
+                "95.0" : 430.32580566666667,
+                "99.0" : 430.32580566666667,
+                "99.9" : 430.32580566666667,
+                "99.99" : 430.32580566666667,
+                "99.999" : 430.32580566666667,
+                "99.9999" : 430.32580566666667,
+                "100.0" : 430.32580566666667
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    430.32580566666667,
+                    423.03619433333336,
+                    424.740014,
+                    427.46290266666665,
+                    430.26058333333333
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 37.243521613492064,
+            "scoreError" : 2.4387435866851344,
+            "scoreConfidence" : [
+                34.80477802680693,
+                39.6822652001772
+            ],
+            "scorePercentiles" : {
+                "0.0" : 36.57113689285714,
+                "50.0" : 37.21587348148148,
+                "90.0" : 38.25206633333333,
+                "95.0" : 38.25206633333333,
+                "99.0" : 38.25206633333333,
+                "99.9" : 38.25206633333333,
+                "99.99" : 38.25206633333333,
+                "99.999" : 38.25206633333333,
+                "99.9999" : 38.25206633333333,
+                "100.0" : 38.25206633333333
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    38.25206633333333,
+                    36.88090328571428,
+                    36.57113689285714,
+                    37.297628074074076,
+                    37.21587348148148
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 774.9704041,
+            "scoreError" : 35.070451713252886,
+            "scoreConfidence" : [
+                739.8999523867471,
+                810.0408558132528
+            ],
+            "scorePercentiles" : {
+                "0.0" : 765.2618955,
+                "50.0" : 773.218146,
+                "90.0" : 789.336021,
+                "95.0" : 789.336021,
+                "99.0" : 789.336021,
+                "99.9" : 789.336021,
+                "99.99" : 789.336021,
+                "99.999" : 789.336021,
+                "99.9999" : 789.336021,
+                "100.0" : 789.336021
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    765.2618955,
+                    776.973708,
+                    773.218146,
+                    770.06225,
+                    789.336021
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 70.23880665333334,
+            "scoreError" : 1.8046787550444179,
+            "scoreConfidence" : [
+                68.43412789828892,
+                72.04348540837776
+            ],
+            "scorePercentiles" : {
+                "0.0" : 69.5229194,
+                "50.0" : 70.3370722,
+                "90.0" : 70.77411113333334,
+                "95.0" : 70.77411113333334,
+                "99.0" : 70.77411113333334,
+                "99.9" : 70.77411113333334,
+                "99.99" : 70.77411113333334,
+                "99.999" : 70.77411113333334,
+                "99.9999" : 70.77411113333334,
+                "100.0" : 70.77411113333334
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    69.5229194,
+                    70.3370722,
+                    70.77411113333334,
+                    70.0976,
+                    70.46233053333333
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.sign",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 730.99035,
+            "scoreError" : 37.80003382017136,
+            "scoreConfidence" : [
+                693.1903161798286,
+                768.7903838201714
+            ],
+            "scorePercentiles" : {
+                "0.0" : 720.427,
+                "50.0" : 727.212396,
+                "90.0" : 744.853958,
+                "95.0" : 744.853958,
+                "99.0" : 744.853958,
+                "99.9" : 744.853958,
+                "99.99" : 744.853958,
+                "99.999" : 744.853958,
+                "99.9999" : 744.853958,
+                "100.0" : 744.853958
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    744.853958,
+                    720.427,
+                    727.212396,
+                    737.029521,
+                    725.428875
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 2.3274918276597694,
+            "scoreError" : 0.34316901323660326,
+            "scoreConfidence" : [
+                1.9843228144231662,
+                2.670660840896373
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.2610984089887642,
+                "50.0" : 2.2732629433106575,
+                "90.0" : 2.4622244303178484,
+                "95.0" : 2.4622244303178484,
+                "99.0" : 2.4622244303178484,
+                "99.9" : 2.4622244303178484,
+                "99.99" : 2.4622244303178484,
+                "99.999" : 2.4622244303178484,
+                "99.9999" : 2.4622244303178484,
+                "100.0" : 2.4622244303178484
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.2732629433106575,
+                    2.2649022471910114,
+                    2.4622244303178484,
+                    2.2610984089887642,
+                    2.375971108490566
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.6890553896274175,
+            "scoreError" : 0.08479243327699176,
+            "scoreConfidence" : [
+                0.6042629563504258,
+                0.7738478229044092
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6520444773022049,
+                "50.0" : 0.6954911825726141,
+                "90.0" : 0.7080262619718309,
+                "95.0" : 0.7080262619718309,
+                "99.0" : 0.7080262619718309,
+                "99.9" : 0.7080262619718309,
+                "99.99" : 0.7080262619718309,
+                "99.999" : 0.7080262619718309,
+                "99.9999" : 0.7080262619718309,
+                "100.0" : 0.7080262619718309
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.6877466540837337,
+                    0.6520444773022049,
+                    0.7019683722067039,
+                    0.6954911825726141,
+                    0.7080262619718309
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 3.13378760853706,
+            "scoreError" : 0.3568320272127852,
+            "scoreConfidence" : [
+                2.776955581324275,
+                3.4906196357498454
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.0425156102719035,
+                "50.0" : 3.1083937777777777,
+                "90.0" : 3.2429332797427652,
+                "95.0" : 3.2429332797427652,
+                "99.0" : 3.2429332797427652,
+                "99.9" : 3.2429332797427652,
+                "99.99" : 3.2429332797427652,
+                "99.999" : 3.2429332797427652,
+                "99.9999" : 3.2429332797427652,
+                "100.0" : 3.2429332797427652
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.0425156102719035,
+                    3.2195021309904153,
+                    3.1083937777777777,
+                    3.2429332797427652,
+                    3.055593243902439
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1.1205764271948147,
+            "scoreError" : 0.04879857406755399,
+            "scoreConfidence" : [
+                1.0717778531272606,
+                1.1693750012623687
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.1082075513812155,
+                "50.0" : 1.1184077675194661,
+                "90.0" : 1.1389747078142696,
+                "95.0" : 1.1389747078142696,
+                "99.0" : 1.1389747078142696,
+                "99.9" : 1.1389747078142696,
+                "99.99" : 1.1389747078142696,
+                "99.999" : 1.1389747078142696,
+                "99.9999" : 1.1389747078142696,
+                "100.0" : 1.1389747078142696
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.1389747078142696,
+                    1.1082075513812155,
+                    1.1269755617977528,
+                    1.1103165474613688,
+                    1.1184077675194661
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 2.980397778034446,
+            "scoreError" : 0.04107368560845077,
+            "scoreConfidence" : [
+                2.9393240924259953,
+                3.021471463642897
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.966864026627219,
+                "50.0" : 2.9797398605341248,
+                "90.0" : 2.995924479166667,
+                "95.0" : 2.995924479166667,
+                "99.0" : 2.995924479166667,
+                "99.9" : 2.995924479166667,
+                "99.99" : 2.995924479166667,
+                "99.999" : 2.995924479166667,
+                "99.9999" : 2.995924479166667,
+                "100.0" : 2.995924479166667
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.966864026627219,
+                    2.9797398605341248,
+                    2.995924479166667,
+                    2.983574059347181,
+                    2.9758864644970413
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1.5613998502117985,
+            "scoreError" : 0.05251243959622741,
+            "scoreConfidence" : [
+                1.5088874106155712,
+                1.6139122898080258
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.5390375766871165,
+                "50.0" : 1.5646776827371696,
+                "90.0" : 1.57569315855573,
+                "95.0" : 1.57569315855573,
+                "99.0" : 1.57569315855573,
+                "99.9" : 1.57569315855573,
+                "99.99" : 1.57569315855573,
+                "99.999" : 1.57569315855573,
+                "99.9999" : 1.57569315855573,
+                "100.0" : 1.57569315855573
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.5646776827371696,
+                    1.5667376697819315,
+                    1.57569315855573,
+                    1.560853163297045,
+                    1.5390375766871165
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 0.6356865054564937,
+            "scoreError" : 0.07749631137114645,
+            "scoreConfidence" : [
+                0.5581901940853473,
+                0.7131828168276402
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6082006702964308,
+                "50.0" : 0.6408916775015934,
+                "90.0" : 0.6604866783124588,
+                "95.0" : 0.6604866783124588,
+                "99.0" : 0.6604866783124588,
+                "99.9" : 0.6604866783124588,
+                "99.99" : 0.6604866783124588,
+                "99.999" : 0.6604866783124588,
+                "99.9999" : 0.6604866783124588,
+                "100.0" : 0.6604866783124588
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.6604866783124588,
+                    0.6448996420782553,
+                    0.6239538590937306,
+                    0.6082006702964308,
+                    0.6408916775015934
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.19852944236627582,
+            "scoreError" : 0.018643465090074543,
+            "scoreConfidence" : [
+                0.17988597727620126,
+                0.21717290745635037
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.19254709629060157,
+                "50.0" : 0.2008792300159872,
+                "90.0" : 0.20379108373884833,
+                "95.0" : 0.20379108373884833,
+                "99.0" : 0.20379108373884833,
+                "99.9" : 0.20379108373884833,
+                "99.99" : 0.20379108373884833,
+                "99.999" : 0.20379108373884833,
+                "99.9999" : 0.20379108373884833,
+                "100.0" : 0.20379108373884833
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.20379108373884833,
+                    0.2008792300159872,
+                    0.20113867480488293,
+                    0.19254709629060157,
+                    0.19429112698105913
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 0.5871617220644698,
+            "scoreError" : 0.006247352389187179,
+            "scoreConfidence" : [
+                0.5809143696752826,
+                0.593409074453657
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.58520025669383,
+                "50.0" : 0.5869941132516053,
+                "90.0" : 0.5890945143863769,
+                "95.0" : 0.5890945143863769,
+                "99.0" : 0.5890945143863769,
+                "99.9" : 0.5890945143863769,
+                "99.99" : 0.5890945143863769,
+                "99.999" : 0.5890945143863769,
+                "99.9999" : 0.5890945143863769,
+                "100.0" : 0.5890945143863769
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.5869941132516053,
+                    0.5890945143863769,
+                    0.5884637248243559,
+                    0.5860560011661807,
+                    0.58520025669383
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 0.2651589648266937,
+            "scoreError" : 5.628467570267949E-4,
+            "scoreConfidence" : [
+                0.26459611806966693,
+                0.2657218115837205
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.2649437488139167,
+                "50.0" : 0.2651678427855447,
+                "90.0" : 0.2653557946145723,
+                "95.0" : 0.2653557946145723,
+                "99.0" : 0.2653557946145723,
+                "99.9" : 0.2653557946145723,
+                "99.99" : 0.2653557946145723,
+                "99.999" : 0.2653557946145723,
+                "99.9999" : 0.2653557946145723,
+                "100.0" : 0.2653557946145723
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.2653557946145723,
+                    0.2651755128069712,
+                    0.2651678427855447,
+                    0.2649437488139167,
+                    0.2651519251124636
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 0.779316561862226,
+            "scoreError" : 0.01766815550507949,
+            "scoreConfidence" : [
+                0.7616484063571465,
+                0.7969847173673055
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.7758331404320987,
+                "50.0" : 0.7772439271317829,
+                "90.0" : 0.7871933891934221,
+                "95.0" : 0.7871933891934221,
+                "99.0" : 0.7871933891934221,
+                "99.9" : 0.7871933891934221,
+                "99.99" : 0.7871933891934221,
+                "99.999" : 0.7871933891934221,
+                "99.9999" : 0.7871933891934221,
+                "100.0" : 0.7871933891934221
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.7769223013910356,
+                    0.7758331404320987,
+                    0.7772439271317829,
+                    0.7793900511627907,
+                    0.7871933891934221
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Sha2s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 0.3892853772327602,
+            "scoreError" : 0.008310010525306073,
+            "scoreConfidence" : [
+                0.38097536670745413,
+                0.39759538775806624
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.38798260533436413,
+                "50.0" : 0.388394584139265,
+                "90.0" : 0.3931282100117325,
+                "95.0" : 0.3931282100117325,
+                "99.0" : 0.3931282100117325,
+                "99.9" : 0.3931282100117325,
+                "99.99" : 0.3931282100117325,
+                "99.999" : 0.3931282100117325,
+                "99.9999" : 0.3931282100117325,
+                "100.0" : 0.3931282100117325
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.388394584139265,
+                    0.3931282100117325,
+                    0.38798260533436413,
+                    0.3883860371229698,
+                    0.38853544955546965
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 2.687198157325351,
+            "scoreError" : 0.011490362382920874,
+            "scoreConfidence" : [
+                2.67570779494243,
+                2.6986885197082717
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.6833097786666666,
+                "50.0" : 2.687225201072386,
+                "90.0" : 2.690321745989305,
+                "95.0" : 2.690321745989305,
+                "99.0" : 2.690321745989305,
+                "99.9" : 2.690321745989305,
+                "99.99" : 2.690321745989305,
+                "99.999" : 2.690321745989305,
+                "99.9999" : 2.690321745989305,
+                "100.0" : 2.690321745989305
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.6833097786666666,
+                    2.685279224,
+                    2.687225201072386,
+                    2.689854836898396,
+                    2.690321745989305
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.8416518902172498,
+            "scoreError" : 0.08348510869275866,
+            "scoreConfidence" : [
+                0.7581667815244912,
+                0.9251369989100084
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.8279448680956306,
+                "50.0" : 0.8328114813587407,
+                "90.0" : 0.8796537252843395,
+                "95.0" : 0.8796537252843395,
+                "99.0" : 0.8796537252843395,
+                "99.9" : 0.8796537252843395,
+                "99.99" : 0.8796537252843395,
+                "99.999" : 0.8796537252843395,
+                "99.9999" : 0.8796537252843395,
+                "100.0" : 0.8796537252843395
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.8279448680956306,
+                    0.8389564549248748,
+                    0.8328114813587407,
+                    0.8796537252843395,
+                    0.8288929214226634
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 3.85651677296038,
+            "scoreError" : 0.2387410542415094,
+            "scoreConfidence" : [
+                3.6177757187188706,
+                4.095257827201889
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.7691781015037593,
+                "50.0" : 3.8561615384615386,
+                "90.0" : 3.94418611372549,
+                "95.0" : 3.94418611372549,
+                "99.0" : 3.94418611372549,
+                "99.9" : 3.94418611372549,
+                "99.99" : 3.94418611372549,
+                "99.999" : 3.94418611372549,
+                "99.9999" : 3.94418611372549,
+                "100.0" : 3.94418611372549
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.8509584942528736,
+                    3.7691781015037593,
+                    3.8620996168582375,
+                    3.94418611372549,
+                    3.8561615384615386
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 1.2928296636128789,
+            "scoreError" : 0.04126613914200456,
+            "scoreConfidence" : [
+                1.2515635244708743,
+                1.3340958027548835
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.2824139030612245,
+                "50.0" : 1.290504177377892,
+                "90.0" : 1.30811762109375,
+                "95.0" : 1.30811762109375,
+                "99.0" : 1.30811762109375,
+                "99.9" : 1.30811762109375,
+                "99.99" : 1.30811762109375,
+                "99.999" : 1.30811762109375,
+                "99.9999" : 1.30811762109375,
+                "100.0" : 1.30811762109375
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.2989227493540052,
+                    1.2841898671775223,
+                    1.2824139030612245,
+                    1.290504177377892,
+                    1.30811762109375
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 3.7588803930535932,
+            "scoreError" : 0.18869095455281656,
+            "scoreConfidence" : [
+                3.5701894385007766,
+                3.94757134760641
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.6977109375,
+                "50.0" : 3.768850033707865,
+                "90.0" : 3.8049125773584906,
+                "95.0" : 3.8049125773584906,
+                "99.0" : 3.8049125773584906,
+                "99.9" : 3.8049125773584906,
+                "99.99" : 3.8049125773584906,
+                "99.999" : 3.8049125773584906,
+                "99.9999" : 3.8049125773584906,
+                "100.0" : 3.8049125773584906
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    3.8049125773584906,
+                    3.7188523148148147,
+                    3.6977109375,
+                    3.768850033707865,
+                    3.8040761018867926
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256r",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 1.8478315085396009,
+            "scoreError" : 0.05930579135563091,
+            "scoreConfidence" : [
+                1.78852571718397,
+                1.9071372998952318
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.834319621572212,
+                "50.0" : 1.8415242673992673,
+                "90.0" : 1.8656801948051949,
+                "95.0" : 1.8656801948051949,
+                "99.0" : 1.8656801948051949,
+                "99.9" : 1.8656801948051949,
+                "99.99" : 1.8656801948051949,
+                "99.999" : 1.8656801948051949,
+                "99.9999" : 1.8656801948051949,
+                "100.0" : 1.8656801948051949
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.834319621572212,
+                    1.834569647810219,
+                    1.863063811111111,
+                    1.8656801948051949,
+                    1.8415242673992673
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128f"
+        },
+        "primaryMetric" : {
+            "score" : 1.4266639337167857,
+            "scoreError" : 0.23783448749219446,
+            "scoreConfidence" : [
+                1.1888294462245912,
+                1.6644984212089802
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.340240388,
+                "50.0" : 1.434805278174037,
+                "90.0" : 1.4881073106508875,
+                "95.0" : 1.4881073106508875,
+                "99.0" : 1.4881073106508875,
+                "99.9" : 1.4881073106508875,
+                "99.99" : 1.4881073106508875,
+                "99.999" : 1.4881073106508875,
+                "99.9999" : 1.4881073106508875,
+                "100.0" : 1.4881073106508875
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.340240388,
+                    1.434805278174037,
+                    1.478713725,
+                    1.4881073106508875,
+                    1.3914529667590028
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "128s"
+        },
+        "primaryMetric" : {
+            "score" : 0.47017798089194,
+            "scoreError" : 0.011845122161524314,
+            "scoreConfidence" : [
+                0.4583328587304157,
+                0.48202310305346435
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.4655356894150418,
+                "50.0" : 0.4712234669169404,
+                "90.0" : 0.47282020424528304,
+                "95.0" : 0.47282020424528304,
+                "99.0" : 0.47282020424528304,
+                "99.9" : 0.47282020424528304,
+                "99.99" : 0.47282020424528304,
+                "99.999" : 0.47282020424528304,
+                "99.9999" : 0.47282020424528304,
+                "100.0" : 0.47282020424528304
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.4655356894150418,
+                    0.4686842702576112,
+                    0.4726262736248237,
+                    0.4712234669169404,
+                    0.47282020424528304
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192f"
+        },
+        "primaryMetric" : {
+            "score" : 2.054187513124635,
+            "scoreError" : 0.11892482740324732,
+            "scoreConfidence" : [
+                1.9352626857213877,
+                2.1731123405278825
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.0124098052208836,
+                "50.0" : 2.052995067346939,
+                "90.0" : 2.0910454,
+                "95.0" : 2.0910454,
+                "99.0" : 2.0910454,
+                "99.9" : 2.0910454,
+                "99.99" : 2.0910454,
+                "99.999" : 2.0910454,
+                "99.9999" : 2.0910454,
+                "100.0" : 2.0910454
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    2.0386506085192697,
+                    2.0910454,
+                    2.052995067346939,
+                    2.0758366845360823,
+                    2.0124098052208836
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "192s"
+        },
+        "primaryMetric" : {
+            "score" : 0.6499478885178908,
+            "scoreError" : 0.016805863382372242,
+            "scoreConfidence" : [
+                0.6331420251355185,
+                0.666753751900263
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6433008106206014,
+                "50.0" : 0.6509232744336569,
+                "90.0" : 0.6542689492517892,
+                "95.0" : 0.6542689492517892,
+                "99.0" : 0.6542689492517892,
+                "99.9" : 0.6542689492517892,
+                "99.99" : 0.6542689492517892,
+                "99.999" : 0.6542689492517892,
+                "99.9999" : 0.6542689492517892,
+                "100.0" : 0.6542689492517892
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.6482279709864603,
+                    0.6433008106206014,
+                    0.6530184372969461,
+                    0.6509232744336569,
+                    0.6542689492517892
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256f"
+        },
+        "primaryMetric" : {
+            "score" : 1.9398519221642203,
+            "scoreError" : 0.1106210296011208,
+            "scoreConfidence" : [
+                1.8292308925630996,
+                2.0504729517653413
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.910910566539924,
+                "50.0" : 1.9336725173076923,
+                "90.0" : 1.9827323313609468,
+                "95.0" : 1.9827323313609468,
+                "99.0" : 1.9827323313609468,
+                "99.9" : 1.9827323313609468,
+                "99.99" : 1.9827323313609468,
+                "99.999" : 1.9827323313609468,
+                "99.9999" : 1.9827323313609468,
+                "100.0" : 1.9827323313609468
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1.9192904732824427,
+                    1.910910566539924,
+                    1.952653722330097,
+                    1.9336725173076923,
+                    1.9827323313609468
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.example.benchmark.Benchmark.verify",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/Users/leonardobasso/Library/Java/JavaVirtualMachines/corretto-26.0.2.1/Contents/Home/bin/java",
+        "jvmArgs" : [
+            "-Dfile.encoding=UTF-8",
+            "-Duser.country=IT",
+            "-Duser.language=en",
+            "-Duser.variant"
+        ],
+        "jdkVersion" : "26.0.2.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "26.0.2.1+11-FR",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "hashName" : "Shake256s",
+            "variant" : "256s"
+        },
+        "primaryMetric" : {
+            "score" : 0.958753671476017,
+            "scoreError" : 0.04491328669474488,
+            "scoreConfidence" : [
+                0.913840384781272,
+                1.0036669581707618
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.9390667217553688,
+                "50.0" : 0.9625993215311005,
+                "90.0" : 0.9680208941289702,
+                "95.0" : 0.9680208941289702,
+                "99.0" : 0.9680208941289702,
+                "99.9" : 0.9680208941289702,
+                "99.99" : 0.9680208941289702,
+                "99.999" : 0.9680208941289702,
+                "99.9999" : 0.9680208941289702,
+                "100.0" : 0.9680208941289702
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    0.9578979580552908,
+                    0.9680208941289702,
+                    0.9390667217553688,
+                    0.9625993215311005,
+                    0.9661834619093539
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
