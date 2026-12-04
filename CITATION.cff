@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Basso"
+    given-names: "Leonardo"
+    affiliation: "Università degli Studi dell'Insubria"
+title: "SphincsPlus: A Kotlin Implementation of SPHINCS+"
+abstract: "A simplified Kotlin implementation of the post-quantum stateless hash-based signature scheme SPHINCS+ (v3/v3.1), developed as part of a Bachelor's thesis."
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: "https://github.com/leonardobasso/SphincsPlus"
+url: "https://github.com/leonardobasso/SphincsPlus"
+keywords:
+  - "post-quantum-cryptography"
+  - "sphincs-plus"
+  - "slh-dsa"
+  - "hash-based-signatures"
+  - "kotlin"
