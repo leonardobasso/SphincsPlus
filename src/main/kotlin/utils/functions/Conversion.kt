@@ -1,4 +1,4 @@
-package org.example.utils.functions
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
 /**
  * From Sphincs+ Doc [2.4]: For x and y non-negative integers, we define Z= toByte(x,y) to be the y-byte string containing the binary representation of x in big-endian byte-order.

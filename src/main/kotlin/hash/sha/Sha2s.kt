@@ -4,9 +4,9 @@ import org.bouncycastle.crypto.digests.SHA256Digest
 import org.bouncycastle.crypto.digests.SHA512Digest
 import org.bouncycastle.crypto.generators.MGF1BytesGenerator
 import org.bouncycastle.crypto.params.MGFParameters
-import org.example.hash.HashInterface
-import org.example.utils.classes.Address
-import org.example.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
 import java.security.MessageDigest
 import javax.crypto.Mac
 import javax.crypto.spec.SecretKeySpec

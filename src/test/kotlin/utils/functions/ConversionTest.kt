@@ -1,7 +1,7 @@
 package utils.functions
 
-import org.example.utils.functions.toUByteArray
-import org.example.utils.functions.toUInt
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUByteArray
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUInt
 import org.junit.jupiter.api.Test
 import kotlin.collections.contentToString
 import kotlin.test.assertContentEquals

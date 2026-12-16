@@ -16,7 +16,7 @@ allOpen {
     annotation("org.openjdk.jmh.annotations.State")
 }
 
-group = "org.example"
+group = "org.codeberg.leonardobasso.sphincsplus"
 version = "1.0-SNAPSHOT"
 
 repositories {

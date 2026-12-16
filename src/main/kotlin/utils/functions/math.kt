@@ -1,4 +1,4 @@
-package org.example.utils.functions
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
 /**
  * Given a base of 4, 16 or 256, it returns its log2 value

@@ -1,4 +1,4 @@
-package org.example.utils.functions
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
 /**
  * From Sphincs+ Doc [2.5]: A byte string can be considered as a string of base "w" numbers

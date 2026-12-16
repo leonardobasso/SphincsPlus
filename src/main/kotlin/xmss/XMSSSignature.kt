@@ -1,4 +1,4 @@
-package org.example.xmss
+package org.codeberg.leonardobasso.sphincsplus.xmss
 
 /**
  * A class representing an XMSS Signature

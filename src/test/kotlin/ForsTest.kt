@@ -1,10 +1,10 @@
-import org.example.fors.FORS
-import org.example.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.fors.FORS
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
 import hash.sha.Sha2r
 import hash.sha.Sha2s
 import hash.shake.Shake256r
 import hash.shake.Shake256s
-import org.example.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.Arguments
 import org.junit.jupiter.params.provider.MethodSource

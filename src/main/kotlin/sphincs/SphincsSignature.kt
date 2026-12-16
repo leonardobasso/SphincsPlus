@@ -1,7 +1,7 @@
-package org.example.sphincs
+package org.codeberg.leonardobasso.sphincsplus.sphincs
 
-import org.example.fors.FORSElement
-import org.example.xmss.XMSSSignature
+import org.codeberg.leonardobasso.sphincsplus.fors.FORSElement
+import org.codeberg.leonardobasso.sphincsplus.xmss.XMSSSignature
 
 @OptIn(ExperimentalUnsignedTypes::class)
 class SphincsSignature(

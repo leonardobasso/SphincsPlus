@@ -1,6 +1,6 @@
 package utils.classes
 
-import org.example.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
 import org.junit.jupiter.api.Test
 import kotlin.test.assertContentEquals
 import kotlin.test.assertFalse

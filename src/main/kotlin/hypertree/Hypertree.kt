@@ -1,8 +1,8 @@
-package org.example.hypertree
+package org.codeberg.leonardobasso.sphincsplus.hypertree
 
-import org.example.utils.classes.Address
-import org.example.xmss.XMSS
-import org.example.xmss.XMSSSignature
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.xmss.XMSS
+import org.codeberg.leonardobasso.sphincsplus.xmss.XMSSSignature
 
 /**
  * The SPHINCS+ hypertree HT is a variant of XMSSMT. It is essentially a certification tree
@@ -19,8 +19,8 @@ import org.example.xmss.XMSSSignature
  * @param w the Witnizer parameter
  * @param xmss an instance of an XMSS scheme
  *
- * @see org.example.xmss.XMSS
- * @see org.example.fors.FORS
+ * @see org.codeberg.leonardobasso.sphincsplus.xmss.XMSS
+ * @see org.codeberg.leonardobasso.sphincsplus.fors.FORS
  */
 @OptIn(ExperimentalUnsignedTypes::class)
 class Hypertree(val height: UInt, val layers: UInt, w: UInt, val xmss: XMSS) {

@@ -1,8 +1,8 @@
-package org.example.utils.functions
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
-import org.example.hypertree.Hypertree
-import org.example.utils.classes.PublicKey
-import org.example.utils.classes.SecretKey
+import org.codeberg.leonardobasso.sphincsplus.hypertree.Hypertree
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.SecretKey
 import java.security.SecureRandom
 
 /**

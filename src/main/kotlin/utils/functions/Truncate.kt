@@ -1,4 +1,4 @@
-package org.example.utils.functions
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
 /**Probably a wrong implementation
  *

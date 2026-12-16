@@ -1,10 +1,10 @@
-package org.example.wots
+package org.codeberg.leonardobasso.sphincsplus.wots
 
-import org.example.hash.HashInterface
-import org.example.utils.classes.Address
-import org.example.utils.functions.baseW
-import org.example.utils.functions.log2W
-import org.example.utils.functions.toUByteArray
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.baseW
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUByteArray
 import kotlin.math.ceil
 
 /**

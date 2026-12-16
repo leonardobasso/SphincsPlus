@@ -1,4 +1,4 @@
-package org.example.utils.classes
+package org.codeberg.leonardobasso.sphincsplus.utils.classes
 
 /**
  * Secret Key class
@@ -6,7 +6,7 @@ package org.example.utils.classes
  * @param seed the Secret Key's seed
  * @param prf a pseudorandom secret used to generate the message digest
  *
- * @see org.example.utils.functions.keyGen
+ * @see org.codeberg.leonardobasso.sphincsplus.utils.functions.keyGen
  */
 @OptIn(ExperimentalUnsignedTypes::class)
 class SecretKey(

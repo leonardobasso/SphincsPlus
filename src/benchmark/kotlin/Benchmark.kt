@@ -1,4 +1,4 @@
-package org.example.benchmark
+package org.codeberg.leonardobasso.sphincsplus.benchmark
 
 import kotlinx.benchmark.BenchmarkMode
 import kotlinx.benchmark.Mode
@@ -14,14 +14,14 @@ import org.openjdk.jmh.annotations.State
 import org.openjdk.jmh.annotations.Warmup
 import kotlin.random.Random
 import kotlin.random.nextUBytes
-import org.example.hypertree.Hypertree
-import org.example.sphincs.Sphincs
-import org.example.sphincs.SphincsSignature
-import org.example.utils.classes.PublicKey
-import org.example.utils.classes.SecretKey
-import org.example.utils.functions.keyGen
-import org.example.wots.WOTS
-import org.example.xmss.XMSS
+import org.codeberg.leonardobasso.sphincsplus.hypertree.Hypertree
+import org.codeberg.leonardobasso.sphincsplus.sphincs.Sphincs
+import org.codeberg.leonardobasso.sphincsplus.sphincs.SphincsSignature
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.SecretKey
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.keyGen
+import org.codeberg.leonardobasso.sphincsplus.wots.WOTS
+import org.codeberg.leonardobasso.sphincsplus.xmss.XMSS
 import org.openjdk.jmh.annotations.Benchmark
 import org.openjdk.jmh.annotations.Fork
 import org.openjdk.jmh.annotations.Level

@@ -1,6 +1,6 @@
-package org.example.wots
+package org.codeberg.leonardobasso.sphincsplus.wots
 
-import org.example.utils.functions.log2W
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
 import kotlin.math.pow
 
 /**

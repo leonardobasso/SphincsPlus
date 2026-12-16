@@ -1,6 +1,6 @@
 package utils.functions
 
-import org.example.utils.functions.log2W
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
 import org.junit.jupiter.api.Test
 import kotlin.test.assertFailsWith
 

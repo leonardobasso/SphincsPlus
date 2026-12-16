@@ -1,7 +1,7 @@
-package org.example.hash
+package org.codeberg.leonardobasso.sphincsplus.hash
 
-import org.example.utils.classes.Address
-import org.example.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
 
 /**
  * Interface for the hash functions used in Sphincs+

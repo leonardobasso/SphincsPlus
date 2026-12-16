@@ -1,15 +1,15 @@
-package org.example.sphincs
+package org.codeberg.leonardobasso.sphincsplus.sphincs
 
-import org.example.fors.FORS
-import org.example.hash.HashInterface
-import org.example.hypertree.Hypertree
-import org.example.utils.classes.Address
-import org.example.utils.classes.PublicKey
-import org.example.utils.classes.SecretKey
-import org.example.utils.functions.toUInt
-import org.example.utils.functions.toULong
-import org.example.wots.WOTS
-import org.example.xmss.XMSS
+import org.codeberg.leonardobasso.sphincsplus.fors.FORS
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.hypertree.Hypertree
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.SecretKey
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUInt
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toULong
+import org.codeberg.leonardobasso.sphincsplus.wots.WOTS
+import org.codeberg.leonardobasso.sphincsplus.xmss.XMSS
 import kotlin.random.Random
 import kotlin.random.nextUBytes
 

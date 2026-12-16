@@ -1,9 +1,9 @@
-package org.example.fors
+package org.codeberg.leonardobasso.sphincsplus.fors
 
 
-import org.example.hash.HashInterface
-import org.example.utils.classes.Address
-import org.example.utils.classes.Node
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Node
 
 /**
  * FORS [..] is a few-time signature scheme
@@ -14,7 +14,7 @@ import org.example.utils.classes.Node
  * @param k the number of private key sets, trees and indices computed from the input string.
  * @param a t = 2^a is the number of elements per private key set, number of leaves per hash tree and upper bound on the index values.
  *
- * @see org.example.hypertree.Hypertree
+ * @see org.codeberg.leonardobasso.sphincsplus.hypertree.Hypertree
  */
 @OptIn(ExperimentalUnsignedTypes::class)
 class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {

@@ -1,9 +1,9 @@
 package hash.shake
 
 import org.bouncycastle.crypto.digests.SHAKEDigest
-import org.example.hash.HashInterface
-import org.example.utils.classes.Address
-import org.example.utils.classes.PublicKey
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.PublicKey
 import java.security.MessageDigest
 import kotlin.experimental.xor
 

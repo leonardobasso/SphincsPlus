@@ -1,4 +1,4 @@
-package org.example.fors
+package org.codeberg.leonardobasso.sphincsplus.fors
 
 /**
  * A class representing a FORS element for the Signature

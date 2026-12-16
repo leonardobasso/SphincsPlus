@@ -1,9 +1,9 @@
-package org.example.xmss
+package org.codeberg.leonardobasso.sphincsplus.xmss
 
-import org.example.hash.HashInterface
-import org.example.utils.classes.Address
-import org.example.utils.classes.Node
-import org.example.wots.WOTS
+import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
+import org.codeberg.leonardobasso.sphincsplus.utils.classes.Node
+import org.codeberg.leonardobasso.sphincsplus.wots.WOTS
 import kotlin.collections.plus
 
 /**
@@ -17,8 +17,8 @@ import kotlin.collections.plus
  *
  * Code from Chapter 5 od SLH-DSA and Chapter 3 of Sphincs v3
  *
- * @see org.example.wots.WOTS
- * @see org.example.hypertree.Hypertree
+ * @see org.codeberg.leonardobasso.sphincsplus.wots.WOTS
+ * @see org.codeberg.leonardobasso.sphincsplus.hypertree.Hypertree
  * @see Node
  * @see XMSSSignature
  */

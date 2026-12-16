@@ -1,7 +1,7 @@
-package org.example.utils.classes
+package org.codeberg.leonardobasso.sphincsplus.utils.classes
 
-import org.example.utils.functions.toUByteArray
-import org.example.utils.functions.toUInt
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUByteArray
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUInt
 
 /**
  *
