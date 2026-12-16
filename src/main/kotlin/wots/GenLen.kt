@@ -23,15 +23,13 @@ fun genLen1(length: Int, base: Int): Int {
  *
  * Code: Algorithm 1, section 3.1 from the SLA-DSA doc
  *
- * @param length the length of the message/hash or of its hash
+ * @param len1 the len1 parameter, calculated using the function genLen1()
  * @param base the base we want to represent the message or its hash
  *
  * @return len2, the number of additional chains needed sign the checksum and thus to prevent a falsification of the sign
  */
-fun genLen2(length: Int, base: Int): Int {
-    val logW = log2W(base)
-    val w = 2.0.pow(logW) // Floating point!!!
-    val len1 = genLen1(length, base)
+fun genLen2(len1: Int, base: Int): Int {
+    val w = 1 shl log2W(base)
     val maxCheckSum = len1 * (w - 1)
 
     var len2 = 1
@@ -55,5 +53,6 @@ fun genLen2(length: Int, base: Int): Int {
  * @return len, the number of hash chains needed to create a key
  */
 fun genLen(length: Int, base: Int): Int {
-    return genLen1(length, base) + genLen2(length, base)
+    val len1 = genLen1(length, base)
+    return len1 + genLen2(len1, base)
 }

@@ -26,9 +26,10 @@ class WOTS(val n: Int, val w: UInt, val hash: HashInterface) {
     private val hashTl = hash::hashTl
     private val hashPRF = hash::hashPRF
 
-    private val len: Int = genLen(n, w.toInt())
     private val len1: Int = genLen1(n, w.toInt())
-    private val len2: Int = genLen2(n, w.toInt())
+    private val len2: Int = genLen2(len1, w.toInt())
+    private val len: Int = len1 + len2
+
 
     private fun chain(msg: UByteArray, index: UInt, steps: UInt, PKSeed: UByteArray, address: Address): UByteArray {
         if (steps == 0u) return msg
