@@ -27,6 +27,25 @@ fun UInt.toUByteArray(length: Int): UByteArray {
  * @return the ByteArray representing the number given in input
  */
 @OptIn(ExperimentalUnsignedTypes::class)
+fun Int.toUByteArray(length: Int): UByteArray {
+    var total = this
+    val out = UByteArray(length)
+
+    for (i in 0 until length) {
+        out[length - 1 - i] = (total % 256).toUByte()
+        total = total shr 8
+    }
+    return out
+}
+
+/**
+ * From Sphincs+ Doc [2.4]: For x and y non-negative integers, we define Z= toByte(x,y) to be the y-byte string containing the binary representation of x in big-endian byte-order.
+ *
+ * @param length the length of the ByteArray we want to output
+ *
+ * @return the ByteArray representing the number given in input
+ */
+@OptIn(ExperimentalUnsignedTypes::class)
 fun ULong.toUByteArray(length: Int): UByteArray {
     var total = this
     val out = UByteArray(length)

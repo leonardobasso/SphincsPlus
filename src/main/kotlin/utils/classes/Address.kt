@@ -34,7 +34,7 @@ class Address {
      * compression function, we use a compressed ADRS for each of these instances.
      *
      * Where possible, this allows for the SHA2 padding to fit within the last input block. Rather than storing the
-     * layer address and type field ina full 4-byte word each, we only include the least-significant byte
+     * layer address and type field in a full 4-byte word each, we only include the least-significant byte
      * of each. Similarly, we only include the least-significant 8 bytes of the 12-byte tree address.
      *
      * @return a 22 Byte compressed address
@@ -128,7 +128,8 @@ class Address {
      * @param treeHeight the tree's height
      */
     fun setTreeHeight(treeHeight: UInt) {
-        setChainAddress(treeHeight)
+        val treeHeightArray = treeHeight.toUByteArray(4)
+        for (i in 24..27) address[i] = treeHeightArray[i - 24]
     }
 
     /**
@@ -138,7 +139,8 @@ class Address {
      * @param treeHeight the tree's height
      */
     fun setTreeHeight(treeHeight: Int) {
-        setChainAddress(treeHeight.toUInt())
+        val treeHeightArray = treeHeight.toUByteArray(4)
+        for (i in 24..27) address[i] = treeHeightArray[i - 24]
     }
 
     /**
@@ -157,7 +159,8 @@ class Address {
      * @param treeIndex the tree Index
      */
     fun setTreeIndex(treeIndex: UInt) {
-        setHashAddress(treeIndex)
+        val treeIndexArray = treeIndex.toUByteArray(4)
+        for (i in 28..31) address[i] = treeIndexArray[i - 28]
     }
 
     /**
