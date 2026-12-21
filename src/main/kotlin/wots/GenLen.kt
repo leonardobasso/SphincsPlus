@@ -1,7 +1,6 @@
 package org.codeberg.leonardobasso.sphincsplus.wots
 
 import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
-import kotlin.math.pow
 
 /**
  * Generates len1 parameter for WOTS+ schemes

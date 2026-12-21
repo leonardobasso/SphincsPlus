@@ -6,7 +6,7 @@ package org.codeberg.leonardobasso.sphincsplus.utils.functions
  * Given a ByteArray, the function returns an array of base "w" integers (w=4 -> i=0,1,2,3)
  *
  * @param byteArray ByteArray to convert into an IntArray
- * @param base element of the set {2,4,8}
+ * @param base element of the set {4, 16, 256}
  * @param length output IntArray length, must be <= (8 * byteArray.size) / log2(base)
  *
  * @return an array of integers

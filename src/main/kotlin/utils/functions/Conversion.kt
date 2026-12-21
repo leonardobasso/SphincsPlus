@@ -38,8 +38,6 @@ fun ULong.toUByteArray(length: Int): UByteArray {
     return out
 }
 
-
-
 /**
  * From SLH-DSA [4.4]: a function that converts a byte string 𝑋 of length 𝑛 to an integer
  *
