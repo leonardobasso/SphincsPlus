@@ -60,9 +60,9 @@ class Hypertree(val height: UInt, val layers: UInt, w: UInt, val xmss: XMSS) {
      */
     fun sign(
         message: UByteArray, SKSeed: UByteArray, PKSeed: UByteArray, indexTree: ULong, indexLeaf: UInt
-    ): MutableList<XMSSSignature> {
+    ): ArrayList<XMSSSignature> {
 
-        val sign = mutableListOf<XMSSSignature>()
+        val sign = ArrayList<XMSSSignature>()
 
         val address = Address()
         address.setLayerAddress(0u)

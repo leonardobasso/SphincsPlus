@@ -70,6 +70,7 @@ class ForsTest {
         val pkSeed = Random.nextUBytes(n)
         val address = Address()
         address.address = Random.nextUBytes(32)
+        address.setTypeAndClear(3u)
 
 
         val pk = fors.pkGen(skSeed, pkSeed, address)

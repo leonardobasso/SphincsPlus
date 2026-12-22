@@ -5,5 +5,5 @@ import org.codeberg.leonardobasso.sphincsplus.xmss.XMSSSignature
 
 @OptIn(ExperimentalUnsignedTypes::class)
 class SphincsSignature(
-    val r: UByteArray, val forsSign: MutableList<FORSElement>, val htSign: MutableList<XMSSSignature>
+    val r: UByteArray, val forsSign: ArrayList<FORSElement>, val htSign: ArrayList<XMSSSignature>
 )

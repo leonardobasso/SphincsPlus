@@ -40,9 +40,13 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
      */
     fun skGen(SKSeed: UByteArray, PKSeed: UByteArray, address: Address, index: UInt): UByteArray {
 
-        address.setTreeHeight(0u)
-        address.setTreeIndex(index)
-        return hashPRF(SKSeed, PKSeed, address)
+        val skAddress = address.copyOf()
+        skAddress.setTypeAndClear(6u)
+        skAddress.setKeyPairAddress(address.getKeyPairAddress())
+
+        skAddress.setTreeHeight(0u)
+        skAddress.setTreeIndex(index)
+        return hashPRF(SKSeed, PKSeed, skAddress)
     }
 
     /**
@@ -69,10 +73,12 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
         val stack = ArrayDeque<Node>()
 
         for (i in 0u until h) {
+
+            val sk = skGen(SKSeed, PKSeed, address, startIndex + i)
             address.setTreeHeight(0u)
             address.setTreeIndex(startIndex + i)
-            val sk = hashPRF(SKSeed, PKSeed, address)
             var node = hashF(PKSeed, address, sk)
+
             address.setTreeHeight(1u)
             address.setTreeIndex(startIndex + i)
             while (stack.isNotEmpty() && stack.last().height == address.getTreeHeight()) {
@@ -120,7 +126,6 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
     fun pkGen(SKSeed: UByteArray, PKSeed: UByteArray, address: Address): UByteArray {
         val root = Array(k.toInt()) { ubyteArrayOf() }
 
-        address.setTypeAndClear(3u)
 
         for (i in 0u until k) {
             root[i.toInt()] = treehash(SKSeed, PKSeed, i * t, a.toUInt(), address.copyOf())
@@ -147,11 +152,10 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
      */
     fun sign(
         message: UByteArray, PKSeed: UByteArray, SKSeed: UByteArray, address: Address
-    ): MutableList<FORSElement> {
+    ): ArrayList<FORSElement> {
         val index = messageToIndices(message)
-        val signature = mutableListOf<FORSElement>()
+        val signature = ArrayList<FORSElement>()
 
-        address.setTypeAndClear(3u)
 
         for (i in 0 until k.toInt()) {
             val ui = i.toUInt()
@@ -159,7 +163,7 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
 
             address.setTreeHeight(0u)
             address.setTreeIndex(ui * t + index[i])
-            val leaf = hashPRF(SKSeed, PKSeed, address)
+            val leaf = skGen(SKSeed, PKSeed, address, ui * t + index[i])
 
             for (j in 0 until a) {
                 val s = (index[i] / (1u shl j)) xor 1u
@@ -183,24 +187,22 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
      * @return the public key
      */
     fun pkFromSign(
-        signature: MutableList<FORSElement>, message: UByteArray, PKSeed: UByteArray, address: Address
+        signature: ArrayList<FORSElement>, message: UByteArray, PKSeed: UByteArray, address: Address
     ): UByteArray {
         val index = messageToIndices(message)
         var node: UByteArray
         val root = Array(k.toInt()) { ubyteArrayOf() }
 
         val treeAddress = address.copyOf()
-        treeAddress.setTypeAndClear(3u)
 
         val forsAddress = address.copyOf()
         forsAddress.setTypeAndClear(4u)
 
         for (i in 0 until k.toInt()) {
-            val ui = i.toUInt()
             val sk = signature[i].leaf
 
             treeAddress.setTreeHeight(0u)
-            treeAddress.setTreeIndex(ui * t + index[i])
+            treeAddress.setTreeIndex(i.toUInt() * t + index[i])
             node = hashF(PKSeed, treeAddress, sk)
 
             val auth = signature[i].auth
