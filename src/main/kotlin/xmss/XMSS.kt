@@ -4,7 +4,6 @@ import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
 import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
 import org.codeberg.leonardobasso.sphincsplus.utils.classes.Node
 import org.codeberg.leonardobasso.sphincsplus.wots.WOTS
-import kotlin.collections.plus
 
 /**
  * Wrapper class for WOTS+ related code
@@ -133,14 +132,15 @@ class XMSS(val height: Int, val length: UInt, val w: UInt, val wots: WOTS, val h
     fun pkFromSign(
         index: UInt, xmssSign: XMSSSignature, message: UByteArray, PKSeed: UByteArray, address: Address
     ): UByteArray {
-
-        val node = Array(2) { ubyteArrayOf() }
+        val ni = PKSeed.size
+        val temp = UByteArray(ni * 2)
 
         address.setTypeAndClear(0u)
         address.setKeyPairAddress(index)
+
         val sign = xmssSign.signature
         val auth = xmssSign.auth
-        node[0] = wots.pkFromSign(sign, message, PKSeed, address)
+        var node = wots.pkFromSign(sign, message, PKSeed, address)
 
         address.setTypeAndClear(2u)
         address.setTreeIndex(index)
@@ -150,13 +150,16 @@ class XMSS(val height: Int, val length: UInt, val w: UInt, val wots: WOTS, val h
 
             if ((index / (1u shl i) % 2u) == 0u) {
                 address.setTreeIndex(address.getTreeIndex() / 2u)
-                node[1] = hashH(PKSeed, address, node[0].plus(auth[i]))
+                node.copyInto(temp, 0)
+                auth[i].copyInto(temp, ni)
             } else {
                 address.setTreeIndex((address.getTreeIndex() - 1u) / 2u)
-                node[1] = hashH(PKSeed, address, auth[i].plus(node[0]))
+                auth[i].copyInto(temp, 0)
+                node.copyInto(temp, ni)
             }
-            node[0] = node[1]
+            node = hashH(PKSeed, address, temp)
+
         }
-        return node[0]
+        return node
     }
 }

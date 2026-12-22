@@ -106,7 +106,7 @@ class Hypertree(val height: UInt, val layers: UInt, w: UInt, val xmss: XMSS) {
      */
     fun verify(
         message: UByteArray,
-        sign: MutableList<XMSSSignature>,
+        sign: ArrayList<XMSSSignature>,
         PKSeed: UByteArray,
         indexTree: ULong,
         indexLeaf: UInt,

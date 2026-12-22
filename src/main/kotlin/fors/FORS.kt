@@ -199,8 +199,10 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
         var node: UByteArray
         val root = Array(k.toInt()) { ubyteArrayOf() }
 
-        val treeAddress = address.copyOf()
+        val ni = n.toInt()
+        val temp = UByteArray(ni * 2)
 
+        val treeAddress = address.copyOf()
         val forsAddress = address.copyOf()
         forsAddress.setTypeAndClear(4u)
 
@@ -217,11 +219,14 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
                 treeAddress.setTreeHeight((j + 1).toUInt())
                 if ((index[i] / (1u shl j) % 2u) == 0u) {
                     treeAddress.setTreeIndex(treeAddress.getTreeIndex() / 2u)
-                    node = hashH(PKSeed, treeAddress, node.plus(auth[j]))
+                    node.copyInto(temp, 0)
+                    auth[j].copyInto(temp, ni)
                 } else {
                     treeAddress.setTreeIndex((treeAddress.getTreeIndex() - 1u) / 2u)
-                    node = hashH(PKSeed, treeAddress, auth[j].plus(node))
+                    auth[j].copyInto(temp, 0)
+                    node.copyInto(temp, ni)
                 }
+                node = hashH(PKSeed, treeAddress, temp)
             }
             root[i] = node
         }
