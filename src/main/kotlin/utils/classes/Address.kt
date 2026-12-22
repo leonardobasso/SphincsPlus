@@ -92,9 +92,11 @@ class Address {
      * - 2u -> TREE
      * - 3u -> FORS_TREE
      * - 4u -> FORS_ROOTS
+     * - 5u -> WOTS_PRF
+     * - 6u -> FORS_PRF
      */
     fun setTypeAndClear(type: UInt) {
-        require(type <= 4u) { "type parameter should be in a range {0u, 4u} instead is $type" }
+        require(type <= 6u) { "type parameter should be in a range {0u, 4u} instead is $type" }
 
         val typeAddress = type.toUByteArray(4)
         for (i in 16..19) address[i] = typeAddress[i - 16]
@@ -117,6 +119,16 @@ class Address {
      * @param chain the chain address
      */
     fun setChainAddress(chain: UInt) {
+        val chainAddress = chain.toUByteArray(4)
+        for (i in 24..27) address[i] = chainAddress[i - 24]
+    }
+
+    /**
+     * Sets the Chain Addresses in the Address Data Structure
+     *
+     * @param chain the chain address
+     */
+    fun setChainAddress(chain: Int) {
         val chainAddress = chain.toUByteArray(4)
         for (i in 24..27) address[i] = chainAddress[i - 24]
     }

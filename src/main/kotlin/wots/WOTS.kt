@@ -3,6 +3,8 @@ package org.codeberg.leonardobasso.sphincsplus.wots
 import org.codeberg.leonardobasso.sphincsplus.hash.HashInterface
 import org.codeberg.leonardobasso.sphincsplus.utils.classes.Address
 import org.codeberg.leonardobasso.sphincsplus.utils.functions.baseW
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.genLen1
+import org.codeberg.leonardobasso.sphincsplus.utils.functions.genLen2
 import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
 import org.codeberg.leonardobasso.sphincsplus.utils.functions.toUByteArray
 import kotlin.math.ceil
@@ -56,21 +58,29 @@ class WOTS(val n: Int, val w: UInt, val hash: HashInterface) {
      */
     fun pkGen(SKSeed: UByteArray, PKSeed: UByteArray, address: Address): UByteArray {
         val pkAddress = address.copyOf()
+        val skAddress = address.copyOf()
+        skAddress.setTypeAndClear(5u)
+        skAddress.setKeyPairAddress(address.getKeyPairAddress())
+
         var sk: UByteArray
         val temp = Array(len) { ubyteArrayOf() }
 
         for (i in 0 until len) {
-            address.setChainAddress(i.toUInt())
+            skAddress.setChainAddress(i)
+            skAddress.setHashAddress(0u)
+            sk = hashPRF(SKSeed, PKSeed, skAddress)
+
+            address.setChainAddress(i)
             address.setHashAddress(0u)
-            sk = hashPRF(SKSeed, PKSeed, address)
+
             temp[i] = chain(
                 sk, 0u, w - 1u, PKSeed, address
-            ) //pseudocode says tmp[i] = chain(sk[i], 0, w - 1, PK.seed, ADRS); I that think s[i] is an error
+            )
         }
         pkAddress.setTypeAndClear(1u)
         pkAddress.setKeyPairAddress(address.getKeyPairAddress())
 
-        return hashTl(PKSeed, address, temp) // pk
+        return hashTl(PKSeed, pkAddress, temp)
     }
 
     /**
@@ -100,13 +110,20 @@ class WOTS(val n: Int, val w: UInt, val hash: HashInterface) {
             checksum = checksum shl (8 - ((len2 * lgW) % 8))
         }
 
-        val len2Bytes = ceil((len2.toDouble() * lgW) % 8)
+        val len2Bytes = ceil((len2.toDouble() * lgW) / 8)
         msg = msg.plus(baseW(checksum.toUByteArray(len2Bytes.toInt()), w, len2))
 
+        val skAddress = address.copyOf()
+        skAddress.setTypeAndClear(5u)
+        skAddress.setKeyPairAddress(address.getKeyPairAddress())
+
         for (i in 0 until len) {
-            address.setChainAddress(i.toUInt())
+            skAddress.setChainAddress(i)
+            skAddress.setHashAddress(0u)
+            sk = hashPRF(SKSeed, PKSeed, skAddress)
+
+            address.setChainAddress(i)
             address.setHashAddress(0u)
-            sk = hashPRF(SKSeed, PKSeed, address)
             sign[i] = chain(sk, 0u, msg[i], PKSeed, address)
         }
         return sign
@@ -139,7 +156,7 @@ class WOTS(val n: Int, val w: UInt, val hash: HashInterface) {
         val lgW = log2W(w)
         checksum = checksum shl (8 - ((len2 * lgW) % 8))
 
-        val len2Bytes = ceil((len2.toDouble() * lgW) % 8)
+        val len2Bytes = ceil((len2.toDouble() * lgW) / 8)
         msg = msg.plus(baseW(checksum.toUByteArray(len2Bytes.toInt()), w, len2))
 
         for (i in 0 until len) {
@@ -151,7 +168,7 @@ class WOTS(val n: Int, val w: UInt, val hash: HashInterface) {
         pkAddress.setTypeAndClear(1u)
         pkAddress.setKeyPairAddress(address.getKeyPairAddress())
 
-        return hashTl(PKSeed, address, temp) //public key
+        return hashTl(PKSeed, pkAddress, temp) //public key
 
     }
 }

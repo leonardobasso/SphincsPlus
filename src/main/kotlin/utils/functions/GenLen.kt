@@ -1,6 +1,4 @@
-package org.codeberg.leonardobasso.sphincsplus.wots
-
-import org.codeberg.leonardobasso.sphincsplus.utils.functions.log2W
+package org.codeberg.leonardobasso.sphincsplus.utils.functions
 
 /**
  * Generates len1 parameter for WOTS+ schemes
