@@ -71,6 +71,8 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
         require((startIndex % h) == 0u) { "startIndex % 2^treeHeight must be equal to 0" }
 
         val stack = ArrayDeque<Node>()
+        val ni = n.toInt()
+        val temp = UByteArray(ni * 2)
 
         for (i in 0u until h) {
 
@@ -83,7 +85,11 @@ class FORS(val k: UInt, val a: Int, val n: UInt, val hash: HashInterface) {
             address.setTreeIndex(startIndex + i)
             while (stack.isNotEmpty() && stack.last().height == address.getTreeHeight()) {
                 address.setTreeIndex(((address.getTreeIndex() - 1u) / 2u))
-                node = hashH(PKSeed, address, stack.removeLast().value.plus(node))
+
+                stack.removeLast().value.copyInto(temp, 0)
+                node.copyInto(temp, ni)
+                node = hashH(PKSeed, address, temp)
+
                 address.setTreeHeight(address.getTreeHeight() + 1u)
             }
             stack.add(Node(node, address.getTreeHeight()))
